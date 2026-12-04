@@ -51,7 +51,7 @@
       border-bottom: 1px solid var(--line);
     }
     .nav-in { display: flex; align-items: center; height: 68px; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.08rem; letter-spacing: -0.02em; color: var(--navy-950); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.18rem; letter-spacing: -0.02em; color: var(--navy-950); }
     .brand small { display: block; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); line-height: 1; margin-top: 2px; }
 
     .nav-menu { display: flex; align-items: center; gap: 8px; margin-left: auto; }
@@ -168,10 +168,6 @@
       padding: 12px; box-shadow: var(--shadow-md); margin-bottom: 18px;
     }
     .asis-frame img { width: 100%; height: auto; display: block; border-radius: 12px; }
-    .asis-cap {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
-      padding: 10px 6px 2px; font-size: 0.82rem; color: var(--ink-soft); font-weight: 600;
-    }
     .ojas-pair { display: grid; grid-template-columns: 1.32fr 0.88fr; gap: 18px; align-items: start; }
     .ojas-gallery { display: grid; grid-template-columns: 1.18fr 0.91fr 0.91fr; gap: 18px; align-items: start; }
     .ojas-gallery .asis-frame img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -366,9 +362,9 @@
     .skip-link:focus { transform: translateY(0); }
 
     .nav-bar { background: rgba(247, 249, 246, 0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-    .nav-in { height: 76px; }
+    .nav-in { height: 84px; }
     .brand { letter-spacing: -0.025em; }
-    .brand-mark { width: 42px; height: 38px; object-fit: contain; object-position: center; }
+    .brand-mark { width: 56px; height: 52px; object-fit: contain; object-position: center; }
     .brand small { letter-spacing: .06em; margin-top: 3px; }
     .nav-link { padding: 8px 12px; border-radius: 7px; transition: color .18s ease, background .18s ease, transform .18s ease; }
     .dd-panel { border-radius: 12px; }
@@ -403,7 +399,6 @@
     .grid-4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
 
     .asis-frame { border-radius: 14px; padding: 10px; box-shadow: var(--shadow-md); }
-    .asis-cap { padding: 10px 4px 2px; font-size: .8rem; }
     .t-panel { border-radius: 14px; box-shadow: none; }
     .p-card { min-height: 330px; border-radius: 14px; padding: 22px; box-shadow: none; transition: transform .2s ease, box-shadow .2s ease; }
     .p-card:hover { box-shadow: var(--shadow-md); }
@@ -567,7 +562,7 @@
   <header class="nav-bar">
     <div class="w nav-in">
       <a href="#home" class="brand" aria-label="Novatey Labs Home">
-        <img class="brand-mark" src="assets/novatey-logo.png" alt="" width="42" height="38" decoding="async">
+        <img class="brand-mark" src="assets/novatey-logo.png" alt="Novatey Labs logo" width="56" height="52" decoding="async">
         <div>
           Novatey Labs
           <small>Private Limited</small>
@@ -614,7 +609,8 @@
       </div>
       <div class="f-bot mono">
         <span>CIN: U61202JK2025PTC017248</span>
-        <span>© 2026 Novatey Labs Pvt. Ltd.</span>
+        <span>© 2026 Novatey Labs Private Limited. All rights reserved.</span>
+        <span><a href="privacy-policy.html" style="color:inherit;">Privacy Policy</a> · <a href="terms-of-use.html" style="color:inherit;">Terms of Use</a></span>
       </div>
     </div>
   </footer>
@@ -669,7 +665,6 @@
       var fb = fallbackSvg || '<div style="padding:36px 20px;border-radius:12px;background:linear-gradient(135deg,#091d3a,#087a84);color:#fff;text-align:center;font-weight:600;">' + alt + '<div style="font-size:0.78rem;opacity:0.8;margin-top:6px;">Place image at ' + src + '</div></div>';
       return '<div class="asis-frame">'
         + '<img src="' + src + '" alt="' + alt + '" loading="lazy" decoding="async" onerror="smartErr(this, \'' + fb.replace(/'/g, "\\'") + '\')">'
-        + '<div class="asis-cap"><span>' + caption + '</span><span class="mono" style="color:var(--teal);font-size:0.74rem;">AS-IS PROJECT VISUAL</span></div>'
         + '</div>';
     }
 
@@ -781,13 +776,7 @@
     }
 
     function renderEvidenceGallery(p) {
-      if (!p.gallery || !p.gallery.length) return '';
-      return '<section class="evidence-section" aria-labelledby="evidence-title">'
-        + '<div class="evidence-head"><span class="sec-eye mono">Project evidence</span><h2 id="evidence-title">The field plan, frame by frame.</h2><p>Selected pages from the T.I.G.E.R. client overview, kept readable as a visual record of the proposed system.</p></div>'
-        + '<div class="evidence-grid">' + p.gallery.map(function(item, i) {
-          var featured = i === 0 || i === 3 || i === 7 ? ' featured' : '';
-          return '<figure class="evidence-card' + featured + '"><img src="' + item[0] + '" alt="' + item[2] + '" loading="lazy" decoding="async"><figcaption><span class="mono">0' + (i + 2) + '</span><span>' + item[1] + '</span></figcaption></figure>';
-        }).join('') + '</div></section>';
+      return '';
     }
 
     function renderSvcCard(s) {
