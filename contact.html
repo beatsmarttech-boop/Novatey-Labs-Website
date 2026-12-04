@@ -580,6 +580,7 @@
     };
 
     var EMAIL = "novateylabsprojects@gmail.com";
+    var CONSULTANCY_EMAIL = "venkatreddymalledi@gmail.com";
 
     function ic(id) { return '<svg width="22" height="22" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
 
@@ -1072,7 +1073,7 @@
             + "\nDate: " + document.getElementById("bd").value
             + "\nTime (IST): " + document.getElementById("bt").value
             + "\nSite Brief: " + document.getElementById("bl").value;
-          window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("[Call Booking] " + topic) + "&body=" + encodeURIComponent(body);
+          window.location.href = "mailto:" + CONSULTANCY_EMAIL + "?subject=" + encodeURIComponent("[Consultancy Call] " + topic) + "&body=" + encodeURIComponent(body);
           showToast("Opening call booking draft...");
         });
       }

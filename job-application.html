@@ -602,6 +602,8 @@
     };
 
     var EMAIL = "novateylabsprojects@gmail.com";
+    var CONSULTANCY_EMAIL = "venkatreddymalledi@gmail.com";
+    var APPLICATION_EMAIL = "venkatreddymalledi@gmail.com";
 
     function ic(id) { return '<svg width="22" height="22" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
 
@@ -996,7 +998,7 @@
           + '<div class="fg"><label for="appResume">Resume / CV</label><input id="appResume" name="resume" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required><div class="application-note" id="resumeNote">PDF, DOC, or DOCX · maximum 5 MB</div></div>'
           + '<label class="application-check"><input id="appConsent" name="consent" type="checkbox" required><span>I confirm that the information I provided is accurate and I consent to Novatey Labs reviewing this application.</span></label>'
           + '<div class="application-actions"><button class="btn btn-primary" type="submit">Submit application →</button><a class="btn btn-outline" href="join-our-team.html">Back to roles</a></div>'
-          + '</form></div><div class="application-success" id="applicationSuccess" tabindex="-1" hidden><span class="sec-eye mono" style="color:#9be9df;">Local preview complete</span><h2>Application ready to send.</h2><p>Your details passed the local checks. This preview does not transmit or store the resume yet; connect the submit handler to your HR inbox or backend before publishing.</p><a class="btn btn-light" href="join-our-team.html">Return to join our team →</a></div></div>'
+          + '</form></div><div class="application-success" id="applicationSuccess" tabindex="-1" hidden><span class="sec-eye mono" style="color:#9be9df;">Email draft opened</span><h2>Application ready to send.</h2><p>Your email client is being opened for venkatreddymalledi@gmail.com. Please attach the selected resume file to the draft before sending.</p><a class="btn btn-light" href="join-our-team.html">Return to join our team →</a></div></div>'
           + '</div></div></section>';
       },
 
@@ -1111,7 +1113,7 @@
             + "\nDate: " + document.getElementById("bd").value
             + "\nTime (IST): " + document.getElementById("bt").value
             + "\nSite Brief: " + document.getElementById("bl").value;
-          window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("[Call Booking] " + topic) + "&body=" + encodeURIComponent(body);
+          window.location.href = "mailto:" + CONSULTANCY_EMAIL + "?subject=" + encodeURIComponent("[Consultancy Call] " + topic) + "&body=" + encodeURIComponent(body);
           showToast("Opening call booking draft...");
         });
       }
@@ -1142,11 +1144,24 @@
             af.reportValidity();
             return;
           }
+          var role = document.getElementById("appRole").value;
+          var name = document.getElementById("appName").value;
+          var body = "Name: " + name
+            + "\nEmail: " + document.getElementById("appEmail").value
+            + "\nPhone: " + document.getElementById("appPhone").value
+            + "\nLocation: " + document.getElementById("appLocation").value
+            + "\nRole area: " + role
+            + "\nExperience: " + document.getElementById("appExperience").value
+            + "\nPortfolio: " + document.getElementById("appPortfolio").value
+            + "\nShort note: " + document.getElementById("appNote").value
+            + "\nResume file: " + file.name
+            + "\n\nPlease attach the selected resume file before sending this email.";
+          window.location.href = "mailto:" + APPLICATION_EMAIL + "?subject=" + encodeURIComponent("[Job Application] " + role + " — " + name) + "&body=" + encodeURIComponent(body);
           document.getElementById("applicationPanel").hidden = true;
           var success = document.getElementById("applicationSuccess");
           success.hidden = false;
           success.focus();
-          showToast("Application checked locally");
+          showToast("Opening application email draft");
         });
       }
     }
