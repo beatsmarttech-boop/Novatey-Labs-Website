@@ -687,23 +687,23 @@
     var PROJECTS = [
       {
         id: "tiger", t: "T.I.G.E.R. at Pench", w: "Pench (Indira Priyadarshini) Tiger Reserve, Maharashtra",
-        st: "Proposed · Phase 1 DPR", img: "pench_cover", chips: ["741 sq. km", "400–500 Cams", "₹93.83 L"],
+        st: "Proposal · Feasibility + Phase 1", img: "pench_cover", chips: ["Wildlife monitoring", "Wireless backhaul", "Solar field nodes"],
         gallery: [
-          ["assets/pench/pench-02.png", "Landscape context: 39 villages, approximately 80,000 residents, and 741 sq. km of proposed coverage.", "Pench landscape and community context"],
+          ["assets/pench/pench-02.png", "Landscape context for a proposed low-intrusion monitoring and response system.", "Pench landscape and community context"],
           ["assets/pench/pench-03.png", "Connected system: field detection, wireless backhaul, control room, and ranger action.", "Pench connected system architecture"],
           ["assets/pench/pench-04.png", "Remote camera sites combine sensing, off-grid power, and weather-ready connectivity.", "Pench remote camera site concept"],
           ["assets/pench/pench-05.png", "Surveyed RF coverage, line-of-sight modeling, and first-phase planning estimates.", "Pench surveyed RF coverage and network planning"],
           ["assets/pench/pench-06.png", "Indicative deployment sequence from validated sites to trained operations.", "Pench deployment sequence"],
           ["assets/pench/pench-07.png", "Detection-to-follow-up workflow targeting a 5 to 10 minute response window.", "Pench incident response workflow"],
           ["assets/pench/pench-08.png", "How earlier, clearer information supports Forest Department field decisions.", "Pench operational decision support"],
-          ["assets/pench/pench-09.png", "First-phase estimate of ₹93.83 lakh including GST.", "Pench first-phase estimate"],
+          ["assets/pench/pench-09.png", "A first-phase planning view for turning feasibility into an approved field deployment.", "Pench first-phase planning view"],
           ["assets/pench/pench-10.png", "Decision path from stakeholder confirmation through validation, clearances, and execution.", "Pench decision path"]
         ],
-        h: [["741 sq. km", "Full target landscape"], ["400–500", "AI PTZ cameras"], ["20–25", "Repeater towers"], ["5–10 min", "Target response (vs 2–4h)"]],
+        h: [["Field-first", "Survey and validation"], ["Three layers", "Capture to control"], ["Off-grid", "Solar-powered sites"], ["Rapid alert", "Response workflow"]],
         b: function() {
           var bars = [["Network, cameras & power", 26.70], ["Control room", 11.06], ["Civil works", 29.97], ["Contingency", 5.42], ["Implementation", 20.69]];
           return asIsFrame("pench_cover", "T.I.G.E.R. Project Proposal Cover — Pench Tiger Reserve", "T.I.G.E.R. Pench Proposal Cover")
-            + '<div class="kpi-4"><div class="kpi warn"><b>2–4 hrs</b><span>Current patrol lag</span></div><div class="kpi warn"><b>5–10 min</b><span>T.I.G.E.R. target</span></div><div class="kpi"><b>-26 to -67 dBm</b><span>Modelled RF signal</span></div><div class="kpi"><b>429–859 Mbps</b><span>Modelled link capacity</span></div></div>'
+            + '<div class="kpi-4"><div class="kpi warn"><b>Field</b><span>Detection layer</span></div><div class="kpi warn"><b>Rapid</b><span>Alert workflow</span></div><div class="kpi"><b>RF</b><span>Terrain planning</span></div><div class="kpi"><b>Solar</b><span>Off-grid resilience</span></div></div>'
             + '<h2 style="font-size:1.35rem;margin-bottom:12px;">Surveyed RF Coverage &amp; Link Modeling (DPR Page 5)</h2>'
             + '<div class="pench-single">'
             +   asIsFrame("pench_heatmap", "Modelled RF Signal Coverage Across Surveyed Pench Sites (-26 to -67 dBm)", "Pench RF signal strength heatmap")
@@ -713,7 +713,7 @@
             + '<div class="tl-row"><div class="tl-step" style="flex:1"><small>1 mo</small>Survey</div><div class="tl-step" style="flex:3"><small>3 mo</small>Civil &amp; Power</div><div class="tl-step" style="flex:6"><small>6 mo</small>Tech Deploy</div><div class="tl-step" style="flex:2"><small>2 mo</small>Training</div></div>'
             + '<h2 style="font-size:1.35rem;margin:20px 0 8px;">First Phase Estimate (incl. 18% GST)</h2>'
             + '<div class="budget-2"><div class="b-box">' + bars.map(function(x){ return '<div class="b-item"><p><span>' + x[0] + '</span><span>₹' + x[1].toFixed(2) + ' L</span></p><div class="b-bar"><i style="width:' + Math.round(x[1]/29.97*100) + '%"></i></div></div>'; }).join('') + '</div>'
-            + '<div class="b-tot"><span style="color:#8adce6;font-size:0.82rem;">Direct ₹80.65 L + GST ₹13.18 L</span><b>₹93.83 L</b><span class="mono" style="font-size:0.8rem;color:#c2d7e8;">Exact: ₹93,83,428</span></div></div>';
+            + '<div class="b-tot"><span style="color:#8adce6;font-size:0.82rem;">Commercial details</span><b>On request</b><span class="mono" style="font-size:0.8rem;color:#c2d7e8;">Public-safe project summary</span></div></div>';
         }
       },
       {
@@ -740,8 +740,8 @@
         }
       },
       {
-        id: "ojas", t: "Project OJAS", w: "RRGS (CITTA INDIA), Kanoi, Jaisalmer", st: "Completed · Jan 2026", img: "ojas_school", chips: ["7 Yrs Offline -> 3 Days", "Thar Desert", "24×7 CCTV"],
-        h: [["7 Years", "Offline before OJAS"], ["2 Weeks", "On-site RF survey"], ["3 Days", "Link installation"], ["24×7", "Wireless campus CCTV"]],
+        id: "ojas", t: "Project OJAS", w: "RRGS · Kanoi, Jaisalmer", st: "Field deployment", img: "ojas_school", chips: ["Thar Desert", "Campus connectivity", "Continuity focused"],
+        h: [["Field-first", "Site feasibility"], ["Dual path", "Connectivity design"], ["External route", "Architecture preserved"], ["24×7", "Operations ready"]],
         b: function() {
           return '<div class="ojas-gallery">'
             +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School (RRGS), Kanoi, Jaisalmer", "User-supplied RRGS campus visual in the Thar desert")
@@ -853,7 +853,7 @@
       return '<div class="terrain-3">'
         + '<div class="t-panel">' + art("assets/pench/pench-01.png", "Pench Tiger Reserve project visual") + '<div class="t-chips"><span class="t-chip">8–12m Solar Towers</span><span class="t-chip">AI PTZ + Fire</span></div><div class="t-impact">2–4 hr lag <span>→ 5–10 min Target</span></div></div>'
         + '<div class="t-panel">' + art("assets/secmol-terrain.png", "SECMOL and Ladakh high-altitude terrain visual") + '<div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">3,207–4,594 m <span>→ Remote Diag</span></div></div>'
-        + '<div class="t-panel">' + art("assets/ojas-school.png", "Representative Project OJAS Thar desert campus concept visual") + '<div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">7 yrs offline <span>→ 3-Day Online</span></div></div>'
+        + '<div class="t-panel">' + art("assets/ojas-school.png", "Representative Project OJAS Thar desert campus concept visual") + '<div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">Architecture first <span>→ Connected campus</span></div></div>'
         + '</div>';
     }
 
@@ -928,9 +928,9 @@
           +   asIsFrame("pench_heatmap", "Modelled RF Signal Strength (-26 to -67 dBm) across surveyed Pench sites", "Pench RF signal coverage heatmap from DPR")
           + '</div>'
           + '<div class="dark-hero" style="margin-top:8px;">'
-          + '  <div><span class="sec-eye mono" style="color:#6feaf5;">741 sq. km · Forest Dept Control Room</span><h2>AI Early Warning &amp; Incident Response</h2><p>400–500 solar AI PTZ cameras, thermal fire sensors &amp; 20–25 repeaters cutting response lag from 2–4 hrs to 5–10 min.</p>'
+          + '  <div><span class="sec-eye mono" style="color:#6feaf5;">Pench · Forest operations</span><h2>AI Early Warning &amp; Incident Response</h2><p>Proposed cameras, fire sensing, solar power, wireless backhaul, and a control-room workflow designed to help field teams detect and coordinate earlier.</p>'
           + '  <div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="#project-tiger" class="btn btn-light">Open Full T.I.G.E.R. Proposal →</a><a href="#book-call" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.28);">Book Calls with Us</a></div></div>'
-          + '  <div class="d-kpis"><div class="d-kpi"><b>741 sq. km</b><span>Proposed coverage</span></div><div class="d-kpi"><b>400–500</b><span>AI field cameras</span></div><div class="d-kpi"><b>6.9 km</b><span>Max cluster link</span></div><div class="d-kpi"><b>₹93.83 L</b><span>Phase 1 incl. GST</span></div></div>'
+          + '  <div class="d-kpis"><div class="d-kpi"><b>Field</b><span>Capture layer</span></div><div class="d-kpi"><b>RF</b><span>Communications layer</span></div><div class="d-kpi"><b>Solar</b><span>Off-grid resilience</span></div><div class="d-kpi"><b>Control</b><span>Response layer</span></div></div>'
           + '</div>'
           + '</div></section>'
 
@@ -953,7 +953,7 @@
           + '<section class="sec soft"><div class="w">'
           + '<div class="sec-head"><span class="sec-eye mono">Project OJAS · Thar Desert</span><h2>From architectural pinboard to 24×7 campus connectivity in 3 days.</h2></div>'
           + '<div class="ojas-gallery">'
-          +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer (7 yrs offline -> online in 3 days)", "Aerial photo of Rajkumari Ratnavati Girls School in the Thar desert")
+          +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer", "Aerial photo of Rajkumari Ratnavati Girls School in the Thar desert")
           +   asIsFrame("ojas_board", "Project OJAS Planning Board (25th Dec, 25) — AP layout, water tower & RF logs", "Project OJAS corkboard with site plan, water tower relay, and RF readings")
           +   asIsFrame("ojas_terrain", "Project OJAS Thar site survey view", "Aerial view of the Project OJAS desert site")
           + '</div>'

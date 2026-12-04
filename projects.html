@@ -283,6 +283,40 @@
     .b-tot { background: linear-gradient(150deg, var(--navy-950), var(--navy-900)); color: #fff; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
     .b-tot b { font-size: 2.4rem; }
 
+    /* Public-safe project stories */
+    .project-blog { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr); gap: 22px; align-items: start; }
+    .story-main { min-width: 0; }
+    .story-main > p, .story-main li { color: var(--ink-soft); line-height: 1.75; }
+    .story-main > p { font-size: 1.02rem; }
+    .story-main h2 { color: var(--navy-950); font-size: clamp(1.45rem, 2.8vw, 2rem); margin: 30px 0 10px; letter-spacing: -.02em; }
+    .story-main h3 { color: var(--navy-950); font-size: 1.02rem; margin: 0 0 4px; }
+    .story-lead { font-size: clamp(1.2rem, 2vw, 1.55rem) !important; line-height: 1.35 !important; color: var(--navy-900) !important; font-weight: 600; letter-spacing: -.02em; }
+    .story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
+    .story-card { border: 1px solid var(--line); border-radius: 15px; padding: 17px; background: var(--bg-soft); }
+    .story-card p { color: var(--ink-soft); font-size: .88rem; line-height: 1.55; margin: 0; }
+    .story-card .mono { display: block; color: var(--teal); font-size: .7rem; margin-bottom: 8px; }
+    .story-steps { display: grid; gap: 10px; margin: 16px 0; }
+    .story-step { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
+    .story-step > b { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--navy-950); color: #7ff0f8; font-size: .75rem; }
+    .story-step p { color: var(--ink-soft); font-size: .9rem; line-height: 1.55; margin: 0; }
+    .story-note { border-left: 4px solid var(--teal); background: var(--cyan-soft); border-radius: 0 15px 15px 0; padding: 18px 20px; margin: 22px 0; }
+    .story-note .mono { display: block; color: var(--teal); font-size: .7rem; margin-bottom: 7px; }
+    .story-note strong { display: block; color: var(--navy-950); margin-bottom: 5px; }
+    .story-note p { color: var(--ink-soft); font-size: .88rem; line-height: 1.6; margin: 0; }
+    .story-note.quiet { border-left-color: var(--orange); background: #fff7ef; }
+    .story-note.quiet .mono { color: var(--orange); }
+    .story-aside { position: sticky; top: 92px; display: grid; gap: 12px; }
+    .story-aside-card { background: var(--navy-950); color: #fff; border-radius: 17px; padding: 21px; box-shadow: var(--shadow-md); }
+    .story-aside-card .mono { color: #7ff0f8; font-size: .68rem; }
+    .story-aside-card h3 { color: #fff; margin: 9px 0; font-size: 1.25rem; }
+    .story-aside-card p { color: #bdd2e4; font-size: .86rem; line-height: 1.55; margin: 0; }
+    .story-aside-card.light { background: #fff; color: var(--navy-950); border: 1px solid var(--line); }
+    .story-aside-card.light h3 { color: var(--navy-950); }
+    .story-aside-card.light p { color: var(--ink-soft); }
+    .story-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+    .story-tags span { padding: 5px 9px; border: 1px solid rgba(127,240,248,.28); border-radius: 999px; color: #bdeff1; font-size: .72rem; }
+    .story-aside-card.light .story-tags span { color: var(--teal); border-color: var(--line-hi); }
+
     .labs-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 16px 0; }
     .lab-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
     .lab-box.feat { background: var(--cyan-soft); border-color: var(--teal); }
@@ -318,6 +352,8 @@
     @media (max-width: 1020px) {
       .iso-grid, .dark-hero, .budget-2, .book-grid, .ojas-pair, .ojas-gallery, .pench-pair { grid-template-columns: 1fr; }
       .terrain-3, .arch-strip, .grid-3, .grid-4, .labs-4, .rules-5, .kpi-4 { grid-template-columns: repeat(2, 1fr); }
+      .project-blog { grid-template-columns: 1fr; }
+      .story-aside { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .f-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 720px) {
@@ -326,6 +362,7 @@
       .dd-panel { display: block; position: static; box-shadow: none; border: 0; padding: 0 0 0 12px; }
       .mob-btn { display: inline-flex; }
       .terrain-3, .arch-strip, .grid-2, .grid-3, .grid-4, .labs-4, .rules-5, .kpi-4, .f-grid { grid-template-columns: 1fr; }
+      .story-grid, .story-aside { grid-template-columns: 1fr; }
       .tl-row { flex-direction: column; }
       .dark-hero { padding: 24px; }
     }
@@ -627,33 +664,37 @@
     var PROJECTS = [
       {
         id: "tiger", t: "T.I.G.E.R. at Pench", w: "Pench (Indira Priyadarshini) Tiger Reserve, Maharashtra",
-        st: "Proposed · Phase 1 DPR", img: "pench_cover", chips: ["741 sq. km", "400–500 Cams", "₹93.83 L"],
+        st: "Proposal · Feasibility + Phase 1", img: "pench_cover", chips: ["Wildlife monitoring", "Wireless backhaul", "Solar field nodes"],
         gallery: [
-          ["assets/pench/pench-02.png", "Landscape context: 39 villages, approximately 80,000 residents, and 741 sq. km of proposed coverage.", "Pench landscape and community context"],
+          ["assets/pench/pench-02.png", "Landscape context for a proposed low-intrusion monitoring and response system.", "Pench landscape and community context"],
           ["assets/pench/pench-03.png", "Connected system: field detection, wireless backhaul, control room, and ranger action.", "Pench connected system architecture"],
           ["assets/pench/pench-04.png", "Remote camera sites combine sensing, off-grid power, and weather-ready connectivity.", "Pench remote camera site concept"],
           ["assets/pench/pench-05.png", "Surveyed RF coverage, line-of-sight modeling, and first-phase planning estimates.", "Pench surveyed RF coverage and network planning"],
           ["assets/pench/pench-06.png", "Indicative deployment sequence from validated sites to trained operations.", "Pench deployment sequence"],
           ["assets/pench/pench-07.png", "Detection-to-follow-up workflow targeting a 5 to 10 minute response window.", "Pench incident response workflow"],
           ["assets/pench/pench-08.png", "How earlier, clearer information supports Forest Department field decisions.", "Pench operational decision support"],
-          ["assets/pench/pench-09.png", "First-phase estimate of ₹93.83 lakh including GST.", "Pench first-phase estimate"],
-          ["assets/pench/pench-10.png", "Decision path from stakeholder confirmation through validation, clearances, and execution.", "Pench decision path"]
+          ["assets/pench/pench-09.png", "A first-phase planning view for turning feasibility into an approved field deployment.", "Pench first-phase planning view"],
+          ["assets/pench/pench-10.png", "Decision path from stakeholder confirmation through validation and execution.", "Pench decision path"]
         ],
-        h: [["741 sq. km", "Full target landscape"], ["400–500", "AI PTZ cameras"], ["20–25", "Repeater towers"], ["5–10 min", "Target response (vs 2–4h)"]],
+        h: [["Field-first", "Survey and validation"], ["Three layers", "Capture to control"], ["Off-grid", "Solar-powered sites"], ["Rapid alert", "Response workflow"]],
         b: function() {
-          var bars = [["Network, cameras & power", 26.70], ["Control room", 11.06], ["Civil works", 29.97], ["Contingency", 5.42], ["Implementation", 20.69]];
-          return asIsFrame("pench_cover", "T.I.G.E.R. Project Proposal Cover — Pench Tiger Reserve", "T.I.G.E.R. Pench Proposal Cover")
-            + '<div class="kpi-4"><div class="kpi warn"><b>2–4 hrs</b><span>Current patrol lag</span></div><div class="kpi warn"><b>5–10 min</b><span>T.I.G.E.R. target</span></div><div class="kpi"><b>-26 to -67 dBm</b><span>Modelled RF signal</span></div><div class="kpi"><b>429–859 Mbps</b><span>Modelled link capacity</span></div></div>'
-            + '<h2 style="font-size:1.35rem;margin-bottom:12px;">Surveyed RF Coverage &amp; Link Modeling (DPR Page 5)</h2>'
-            + '<div class="pench-single">'
-            +   asIsFrame("pench_heatmap", "Modelled RF Signal Coverage Across Surveyed Pench Sites (-26 to -67 dBm)", "Pench RF signal strength heatmap")
-            + '</div>'
-            + '<h2 style="font-size:1.35rem;margin:20px 0 8px;">Incident Workflow &amp; 12-Month Rollout</h2>'
-            + '<div class="tl-row"><div class="tl-step" style="flex:1"><small>0–30 sec</small>Detect</div><div class="tl-step" style="flex:1"><small>30–60 sec</small>Alert Ranger</div><div class="tl-step" style="flex:1"><small>1–5 min</small>Dispatch</div><div class="tl-step" style="flex:1"><small>5–10 min</small>Confirm &amp; Log</div></div>'
-            + '<div class="tl-row"><div class="tl-step" style="flex:1"><small>1 mo</small>Survey</div><div class="tl-step" style="flex:3"><small>3 mo</small>Civil &amp; Power</div><div class="tl-step" style="flex:6"><small>6 mo</small>Tech Deploy</div><div class="tl-step" style="flex:2"><small>2 mo</small>Training</div></div>'
-            + '<h2 style="font-size:1.35rem;margin:20px 0 8px;">First Phase Estimate (incl. 18% GST)</h2>'
-            + '<div class="budget-2"><div class="b-box">' + bars.map(function(x){ return '<div class="b-item"><p><span>' + x[0] + '</span><span>₹' + x[1].toFixed(2) + ' L</span></p><div class="b-bar"><i style="width:' + Math.round(x[1]/29.97*100) + '%"></i></div></div>'; }).join('') + '</div>'
-            + '<div class="b-tot"><span style="color:#8adce6;font-size:0.82rem;">Direct ₹80.65 L + GST ₹13.18 L</span><b>₹93.83 L</b><span class="mono" style="font-size:0.8rem;color:#c2d7e8;">Exact: ₹93,83,428</span></div></div>';
+          return '<div class="project-blog"><article class="story-main">'
+            + asIsFrame("pench_cover", "T.I.G.E.R. · Tracking Intelligence for Guidance and Engagement Response", "Pench T.I.G.E.R. project overview")
+            + '<p class="story-lead">Designing earlier warning for a living landscape, with technology that supports field teams without overpowering the habitat it is meant to protect.</p>'
+            + '<p>Pench brings together wildlife movement, fire risk, community edges, and difficult terrain. The T.I.G.E.R. proposal approaches that complexity as one connected system: detect a signal in the field, move it across a resilient wireless layer, and give an authorised team the context needed to decide what happens next.</p>'
+            + '<h2>The brief: shorten the distance between an event and a response</h2>'
+            + '<p>The project was shaped around a practical operating challenge. Foot and vehicle patrols remain essential, but they cannot provide continuous visibility across a large, changing landscape. The proposed system adds a low-intrusion digital layer for earlier detection, clearer location sharing, and searchable incident records.</p>'
+            + '<div class="story-grid"><div class="story-card"><span class="mono">01 / DETECT</span><h3>See the signal earlier</h3><p>AI-enabled PTZ cameras and dedicated fire sensing are proposed at selected corridors, edges, and risk locations.</p></div><div class="story-card"><span class="mono">02 / CONNECT</span><h3>Carry it across terrain</h3><p>Directional point-to-point links and point-to-multipoint distribution move alerts across difficult line-of-sight conditions.</p></div><div class="story-card"><span class="mono">03 / COORDINATE</span><h3>Give teams context</h3><p>A control-room view, device health information, video records, and mobile alerts support informed dispatch.</p></div><div class="story-card"><span class="mono">04 / LEARN</span><h3>Keep a usable record</h3><p>Incident logging creates a better base for follow-up, operational review, and adaptive management.</p></div></div>'
+            + '<h2>The approach: three layers, one operating picture</h2>'
+            + '<div class="story-steps"><div class="story-step"><b>01</b><div><h3>Field layer</h3><p>Place AI cameras, fire sensors, approved alert devices, and solar power where the operating problem actually occurs.</p></div></div><div class="story-step"><b>02</b><div><h3>Communications layer</h3><p>Use surveyed line-of-sight, directional radios, access points, and repeaters to move data without depending on new road access.</p></div></div><div class="story-step"><b>03</b><div><h3>Control layer</h3><p>Bring network health, live camera views, storage, alerts, and field location information into a workflow the response team can use.</p></div></div></div>'
+            + '<div class="story-note"><span class="mono">DESIGN PRINCIPLE</span><strong>Build the information path before adding the equipment.</strong><p>The feasibility work combines field positions, digital elevation, line-of-sight analysis, RF planning, and operational workflow so the proposed hardware is tied to a real response decision.</p></div>'
+            + '<h2>From model to field-ready plan</h2>'
+            + '<p>The project evidence moves from terrain and coverage studies into a phased delivery path: validate sites, prepare infrastructure, deploy the communications and sensing layer, then train the people who will operate and maintain it. Each stage remains subject to client approvals, field verification, and the conditions found on site.</p>'
+            + '<div class="story-note quiet"><span class="mono">CLIENT PERSPECTIVE</span><strong>The supplied DPR contains no direct client quotation.</strong><p>It does document the intended client outcome: earlier, more coordinated incident awareness with a design that respects ecological and operational constraints.</p></div>'
+            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">T.I.G.E.R. / PENCH</span><h3>A connected response layer for the forest edge.</h3><p>A proposal-led system for bringing sensing, wireless backhaul, solar power, and field coordination into one operating picture.</p><div class="story-tags"><span>AI PTZ</span><span>RF planning</span><span>Solar nodes</span><span>Control room</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Engineering approach, system thinking, and field design decisions. Commercial and site-specific details are intentionally omitted.</p></div></aside></div>'
+            + '<section style="margin-top:28px;"><h2 style="font-size:1.35rem;margin-bottom:12px;">The planning evidence</h2>'
+            + asIsFrame("pench_heatmap", "Terrain and predicted wireless coverage used to shape the first-phase approach", "Pench terrain and coverage planning visual")
+            + '</section>';
         }
       },
       {
@@ -680,34 +721,55 @@
         }
       },
       {
-        id: "ojas", t: "Project OJAS", w: "RRGS (CITTA INDIA), Kanoi, Jaisalmer", st: "Completed · Jan 2026", img: "ojas_school", chips: ["7 Yrs Offline -> 3 Days", "Thar Desert", "24×7 CCTV"],
-        h: [["7 Years", "Offline before OJAS"], ["2 Weeks", "On-site RF survey"], ["3 Days", "Link installation"], ["24×7", "Wireless campus CCTV"]],
+        id: "ojas", t: "Project OJAS", w: "RRGS · Kanoi, Jaisalmer", st: "Field deployment", img: "ojas_school", chips: ["Thar Desert", "Campus connectivity", "Continuity focused"],
+        h: [["Field-first", "Site feasibility"], ["Dual path", "Connectivity design"], ["External route", "Architecture preserved"], ["24×7", "Operations ready"]],
         b: function() {
-          return '<div class="ojas-gallery">'
-            +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School (RRGS), Kanoi, Jaisalmer", "User-supplied RRGS campus visual in the Thar desert")
-            +   asIsFrame("ojas_board", "Project OJAS Engineering Planning Wall · 25th Dec, 25", "Project OJAS corkboard with campus floor plan, AP zones, water tower link, and 5G RF readings")
-            +   asIsFrame("ojas_terrain", "Project OJAS Thar site survey view", "User-supplied aerial view of the Project OJAS desert site")
+          return '<div class="project-blog"><article class="story-main">'
+            + '<div class="ojas-gallery">'
+            +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer", "RRGS campus in the Thar desert")
+            +   asIsFrame("ojas_board", "Project OJAS planning board", "Project OJAS engineering planning board")
+            +   asIsFrame("ojas_terrain", "Project OJAS site context", "Thar desert site context for Project OJAS")
             + '</div>'
-            + '<h2 style="font-size:1.35rem;margin:18px 0 12px;">Directional RF vs. LiFi (Engineering Comparison)</h2>'
-            + '<div style="overflow-x:auto;"><table class="cmp-table"><tr><th>Parameter</th><th>LiFi</th><th>Directional RF (Novatey)</th></tr>'
-            + '<tr><td>Outdoor range</td><td>Tens to few hundred metres</td><td>Hundreds of metres to tens of km</td></tr>'
-            + '<tr><td>Dust &amp; sun</td><td>Degrades signal; frequent cleaning</td><td>Resilient; periodic alignment</td></tr>'
-            + '<tr><td>Solar budget</td><td>High-power LED arrays</td><td>10–30 W per device, solar-ready</td></tr>'
-            + '<tr><td>Cost</td><td>Higher &amp; uncertain</td><td>Lower &amp; predictable</td></tr></table></div>';
+            + '<p class="story-lead">A connectivity plan for a desert campus that treats architecture, power continuity, and maintainability as part of the engineering brief.</p>'
+            + '<p>Project OJAS began with a simple question: how do you create dependable internet and campus visibility without turning a distinctive school building into a construction site? The answer was a field-led approach that connected the available telecom infrastructure to the campus while keeping the building fabric and daily operations in view.</p>'
+            + '<h2>The brief: make connectivity dependable and discreet</h2>'
+            + '<p>The supplied plan records a school environment where reliability matters as much as bandwidth. The network needed to continue through power interruptions, remain serviceable after handover, and fit around the existing architecture rather than force structural changes.</p>'
+            + '<div class="story-grid"><div class="story-card"><span class="mono">01 / OBSERVE</span><h3>Start with the site</h3><p>On-ground checks covered infrastructure, power backup, pathways, visibility, and the practical route into the campus.</p></div><div class="story-card"><span class="mono">02 / LINK</span><h3>Use the shortest reliable path</h3><p>Nearby telecom infrastructure and clear line-of-sight informed a directional wireless last-mile approach.</p></div><div class="story-card"><span class="mono">03 / PROTECT</span><h3>Preserve the building</h3><p>External routing, concealed cable paths, and discreet equipment placement reduce visual and structural impact.</p></div><div class="story-card"><span class="mono">04 / CONTINUE</span><h3>Design for uptime</h3><p>Redundant connectivity, power backup, central equipment, and structured internal cabling create a maintainable system.</p></div></div>'
+            + '<h2>The approach: from feasibility to an installable network</h2>'
+            + '<div class="story-steps"><div class="story-step"><b>01</b><div><h3>Validate availability</h3><p>Confirm that the surrounding telecom infrastructure, line-of-sight conditions, and campus entry point can support a stable last-mile link.</p></div></div><div class="story-step"><b>02</b><div><h3>Separate provider and campus responsibilities</h3><p>Define the handoff clearly: the provider link reaches the school boundary, then the internal network takes over through a structured and controlled layout.</p></div></div><div class="story-step"><b>03</b><div><h3>Route without disturbing the architecture</h3><p>Keep cabling external where needed, conceal it within existing architectural features, and avoid drilling or facade changes.</p></div></div><div class="story-step"><b>04</b><div><h3>Build in resilience</h3><p>Use dual connectivity and power continuity planning so a single provider or grid interruption does not become a campus-wide outage.</p></div></div></div>'
+            + '<div class="story-note"><span class="mono">DESIGN PRINCIPLE</span><strong>Reliability is also a visual and operational decision.</strong><p>For OJAS, the network design was shaped around the school as a working place: discreet installation, clear maintenance boundaries, and continuity through the conditions most likely to interrupt service.</p></div>'
+            + '<h2>What the plan makes possible</h2>'
+            + '<p>The result is a practical path toward continuous campus connectivity, easier troubleshooting, and future expansion without rebuilding the school environment around the network. The approach can be reused wherever a sensitive campus needs modern connectivity while preserving its identity.</p>'
+            + '<div class="story-note quiet"><span class="mono">CLIENT PERSPECTIVE</span><strong>The supplied plan contains no direct client quotation.</strong><p>It does document the priorities the solution was designed around: uninterrupted access, minimal intervention, preserved architecture, and a clear handover between external service and internal campus infrastructure.</p></div>'
+            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">PROJECT OJAS / THAR</span><h3>Connectivity that disappears into the campus.</h3><p>A field-tested approach combining directional wireless, redundancy, power continuity, and discreet internal distribution.</p><div class="story-tags"><span>Directional RF</span><span>Dual path</span><span>Power backup</span><span>CAT6</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Engineering approach and design intent. Commercial and site-specific details are intentionally omitted.</p></div></aside></div>'
+            + '<section style="margin-top:28px;"><h2 style="font-size:1.35rem;margin-bottom:12px;">The field evidence</h2>'
+            + '<div class="ojas-gallery">'
+            +   asIsFrame("ojas_board", "Planning evidence: access points, pathways, and site decisions", "Project OJAS planning evidence")
+            +   asIsFrame("ojas_terrain", "Field context used to shape the installation plan", "Project OJAS field context")
+            + '</div></section>';
         }
       },
       {
-        id: "gorewada", t: "Gorewada International Zoo", w: "FDCM Gorewada Zoo, Nagpur", st: "DPR Submitted", img: "gor", chips: ["4-Mo Study", "GIS + DEM", "DPR Delivered"],
-        h: [["4 Months", "Field & GIS process"], ["145 ha", "Indian Safari"], ["90 ha", "African Safari"], ["65 ha", "Night Safari"]],
+        id: "gorewada", t: "Gorewada International Zoo", w: "Project SIMHA · Nagpur", st: "Phase 1 · Network DPR", img: "gor", chips: ["Forest campus", "Wireless backbone", "Future-ready"],
+        h: [["Phase 1", "Network backbone"], ["Hub + nodes", "Campus architecture"], ["RF survey", "Before procurement"], ["Future-ready", "Built to extend"]],
         b: function() {
-          return asIsFrame("gor", "Gorewada International Zoo Master Plan (145 ha Indian, 90 ha African, 65 ha Night Safari)", "Gorewada International Zoo Master Plan")
-            + '<div class="rules-5" style="margin-top:20px;">'
-            + '<div class="rule-tile"><span class="mono num">01</span><strong>Field Surveys</strong><span>On-ground terrain audit</span></div>'
-            + '<div class="rule-tile"><span class="mono num">02</span><strong>GIS Mapping</strong><span>Spatial zone planning</span></div>'
-            + '<div class="rule-tile"><span class="mono num">03</span><strong>Elevation DEM</strong><span>Contour &amp; LoS modeling</span></div>'
-            + '<div class="rule-tile"><span class="mono num">04</span><strong>RF Coverage</strong><span>Tower &amp; relay placement</span></div>'
-            + '<div class="rule-tile"><span class="mono num">05</span><strong>DPR Delivered</strong><span>Submitted to FDCM</span></div>'
-            + '</div>';
+          return '<div class="project-blog"><article class="story-main">'
+            + asIsFrame("gor", "Gorewada International Zoo master plan and operating zones", "Gorewada International Zoo master plan")
+            + '<p class="story-lead">Building the digital backbone before adding more digital services: a phased connectivity approach for a large, public-facing wildlife campus.</p>'
+            + '<p>Gorewada Zoo combines administration, visitor movement, ticketing, and wildlife operations across a dispersed campus. Project SIMHA starts with the connective layer that lets those functions work together reliably, then leaves room for future surveillance, visitor Wi-Fi, and IoT services.</p>'
+            + '<h2>The brief: connect the places that keep the campus moving</h2>'
+            + '<p>The Phase 1 plan focuses on the operational points where connectivity creates immediate value: the central office, entry operations, ticketing, and visitor coordination. The goal is not simply to bring internet to a few buildings, but to create a structured backbone that can support the zoo as its digital operations grow.</p>'
+            + '<div class="story-grid"><div class="story-card"><span class="mono">01 / OPERATIONS</span><h3>Make daily work dependable</h3><p>Connect administrative systems and visitor-facing operations through a common campus network.</p></div><div class="story-card"><span class="mono">02 / VISITORS</span><h3>Keep entry services moving</h3><p>Support ticketing, payment, reporting, and coordination where visitors arrive and depart.</p></div><div class="story-card"><span class="mono">03 / SCALE</span><h3>Prepare for what comes next</h3><p>Design the core with enough headroom for later surveillance, Wi-Fi, and monitoring layers.</p></div><div class="story-card"><span class="mono">04 / STEWARDSHIP</span><h3>Work with the forest campus</h3><p>Plan weather resilience, site access, wildlife protocols, and minimal ecological disturbance into the installation.</p></div></div>'
+            + '<h2>The approach: one hub, distributed nodes, clear boundaries</h2>'
+            + '<div class="story-steps"><div class="story-step"><b>01</b><div><h3>Survey before selecting equipment</h3><p>Confirm line of sight, tree canopy, mounting conditions, distances, power availability, and site access before procurement is finalised.</p></div></div><div class="story-step"><b>02</b><div><h3>Build a hub-and-spoke backbone</h3><p>Use the administrative block as the central hub, then connect visitor and ticketing nodes through dedicated point-to-point or point-to-multipoint wireless links.</p></div></div><div class="story-step"><b>03</b><div><h3>Protect and segment the network</h3><p>Pair managed switching, weatherproof enclosures, surge protection, and VLAN separation so operational traffic stays controlled as new services are added.</p></div></div><div class="story-step"><b>04</b><div><h3>Commission, document, hand over</h3><p>Test the links, configure the network, create as-built documentation, and transfer a system the campus team can operate and maintain.</p></div></div></div>'
+            + '<div class="story-note"><span class="mono">DESIGN PRINCIPLE</span><strong>The first phase should make the next phase easier.</strong><p>Instead of treating connectivity as a one-off link, the plan creates a repeatable backbone for future wildlife monitoring, visitor services, and campus-wide extensions.</p></div>'
+            + '<h2>Designing for a living campus</h2>'
+            + '<p>A wildlife institution has different constraints from an office park. Installation windows, monsoon conditions, foliage, power stability, and movement protocols all affect the final design. The approach keeps those realities in the engineering loop rather than treating them as exceptions after procurement.</p>'
+            + '<div class="story-note quiet"><span class="mono">CLIENT PERSPECTIVE</span><strong>The supplied DPR contains no direct client quotation.</strong><p>It does document the administration’s priority: a reliable, scalable connectivity layer that improves current visitor and office operations while enabling future monitoring systems.</p></div>'
+            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">PROJECT SIMHA / GOREWADA</span><h3>Infrastructure for a more connected wildlife institution.</h3><p>A phased wireless backbone that joins office operations, entry services, ticketing, and future digital systems.</p><div class="story-tags"><span>PtP / PtMP</span><span>VLANs</span><span>RF survey</span><span>Weather ready</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Architecture, engineering approach, and operational intent. Commercial and client-confidential details are intentionally omitted.</p></div></aside></div>'
+            + '<section style="margin-top:28px;"><h2 style="font-size:1.35rem;margin-bottom:12px;">The project context</h2>'
+            + asIsFrame("gor", "A spatial view of Gorewada Zoo and its operating landscape", "Gorewada Zoo site context")
+            + '</section>';
         }
       }
     ];
@@ -795,7 +857,7 @@
       return '<div class="terrain-3">'
         + '<div class="t-panel"><div class="t-art">' + art("forest") + '</div><div class="t-chips"><span class="t-chip">8–12m Solar Towers</span><span class="t-chip">AI PTZ + Fire</span></div><div class="t-impact">2–4 hr lag <span>→ 5–10 min Target</span></div></div>'
         + '<div class="t-panel"><div class="t-art">' + art("ladakh") + '</div><div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">3,207–4,594 m <span>→ Remote Diag</span></div></div>'
-        + '<div class="t-panel"><div class="t-art">' + art("thar") + '</div><div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">7 yrs offline <span>→ 3-Day Online</span></div></div>'
+        + '<div class="t-panel"><div class="t-art">' + art("thar") + '</div><div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">Architecture first <span>→ Connected campus</span></div></div>'
         + '</div>';
     }
 
@@ -829,9 +891,9 @@
           + '</div></div>'
           + '<div class="signal-bar" aria-label="Novatey deployment profile">'
           + '  <span class="signal-kicker mono">FIELD SYSTEM / DEPLOYMENT PROFILE</span>'
-          + '  <span class="signal-item"><i class="signal-dot"></i> 6.9 km max cluster link</span>'
-          + '  <span class="signal-item"><i class="signal-dot"></i> 10–30 W solar nodes</span>'
-          + '  <span class="signal-item"><i class="signal-dot"></i> 5–10 min response target</span>'
+          + '  <span class="signal-item"><i class="signal-dot"></i> Terrain-first RF planning</span>'
+          + '  <span class="signal-item"><i class="signal-dot"></i> Solar-ready field nodes</span>'
+          + '  <span class="signal-item"><i class="signal-dot"></i> Detect → alert → respond</span>'
           + '</div>'
           + '</div></section>'
 
@@ -850,13 +912,13 @@
           + '<section class="sec soft"><div class="w">'
           + '<div class="sec-head"><span class="sec-eye mono">T.I.G.E.R. · Pench Tiger Reserve (DPR)</span><h2>Surveyed RF coverage &amp; 3D line-of-sight network planning.</h2></div>'
           + '<div class="pench-pair">'
-          +   asIsFrame("pench_heatmap", "Modelled RF Signal Strength (-26 to -67 dBm) across surveyed Pench sites", "Pench RF signal coverage heatmap from DPR")
-          +   asIsFrame("pench_los", "Elevation Profile &amp; Radial Link Modeling (429–859 Mbps · 6.9 km max cluster link)", "Pench 3D line-of-sight radial link model from DPR")
+          +   asIsFrame("pench_heatmap", "Terrain and predicted wireless coverage across surveyed Pench sites", "Pench RF signal coverage heatmap from DPR")
+          +   asIsFrame("pench_los", "Elevation profile and radial link modeling for the proposed network", "Pench 3D line-of-sight radial link model from DPR")
           + '</div>'
           + '<div class="dark-hero" style="margin-top:8px;">'
-          + '  <div><span class="sec-eye mono" style="color:#6feaf5;">741 sq. km · Forest Dept Control Room</span><h2>AI Early Warning &amp; Incident Response</h2><p>400–500 solar AI PTZ cameras, thermal fire sensors &amp; 20–25 repeaters cutting response lag from 2–4 hrs to 5–10 min.</p>'
+          + '  <div><span class="sec-eye mono" style="color:#6feaf5;">Pench · Forest operations</span><h2>AI early warning &amp; incident response</h2><p>Proposed cameras, fire sensing, solar power, wireless backhaul, and a control-room workflow designed to help field teams detect and coordinate earlier.</p>'
           + '  <div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="#project-tiger" class="btn btn-light">Open Full T.I.G.E.R. Proposal →</a><a href="#book-call" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.28);">Book Calls with Us</a></div></div>'
-          + '  <div class="d-kpis"><div class="d-kpi"><b>741 sq. km</b><span>Proposed coverage</span></div><div class="d-kpi"><b>400–500</b><span>AI field cameras</span></div><div class="d-kpi"><b>6.9 km</b><span>Max cluster link</span></div><div class="d-kpi"><b>₹93.83 L</b><span>Phase 1 incl. GST</span></div></div>'
+          + '  <div class="d-kpis"><div class="d-kpi"><b>Field</b><span>Capture layer</span></div><div class="d-kpi"><b>RF</b><span>Communications layer</span></div><div class="d-kpi"><b>Solar</b><span>Off-grid resilience</span></div><div class="d-kpi"><b>Control</b><span>Response layer</span></div></div>'
           + '</div>'
           + '</div></section>'
 
@@ -877,10 +939,10 @@
 
           /* As-Is Field Showcase 3: Project OJAS */
           + '<section class="sec soft"><div class="w">'
-          + '<div class="sec-head"><span class="sec-eye mono">Project OJAS · Thar Desert</span><h2>From architectural pinboard to 24×7 campus connectivity in 3 days.</h2></div>'
+          + '<div class="sec-head"><span class="sec-eye mono">Project OJAS · Thar Desert</span><h2>From architectural intent to discreet campus connectivity.</h2></div>'
           + '<div class="ojas-gallery">'
-          +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer (7 yrs offline -> online in 3 days)", "Aerial photo of Rajkumari Ratnavati Girls School in the Thar desert")
-          +   asIsFrame("ojas_board", "Project OJAS Planning Board (25th Dec, 25) — AP layout, water tower & RF logs", "Project OJAS corkboard with site plan, water tower relay, and RF readings")
+          +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer", "Aerial photo of Rajkumari Ratnavati Girls School in the Thar desert")
+          +   asIsFrame("ojas_board", "Project OJAS planning board — access points, pathways, and RF planning", "Project OJAS corkboard with site plan and RF planning")
           +   asIsFrame("ojas_terrain", "Project OJAS Thar site survey view", "Aerial view of the Project OJAS desert site")
           + '</div>'
           + '<div style="margin-top:6px;"><a href="#project-ojas" class="btn btn-outline">Compare Directional RF vs LiFi →</a></div>'
