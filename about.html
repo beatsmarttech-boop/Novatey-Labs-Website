@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Novatey Labs — About us</title>
+  <meta name="description" content="Novatey Labs Private Limited — Custom electronics, off-grid solar power, AI surveillance, and long-range wireless connectivity across Ladakh, forests, and deserts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1f2a'/%3E%3Cpath d='M15 14h34L32 50z' fill='none' stroke='%2348c0b2' stroke-width='6' stroke-linejoin='round'/%3E%3Cpath d='M23 30h18' stroke='%23f3f6f3' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f5f8fc;
+      --navy-950: #061428;
+      --navy-900: #0b2242;
+      --ink: #0f2430;
+      --ink-soft: #526877;
+      --ink-muted: #7b909e;
+      --teal: #087a84;
+      --cyan: #00b8cc;
+      --cyan-soft: #e6f7f9;
+      --purple: #6b3fd9;
+      --orange: #e36818;
+      --pink: #b92b7e;
+      --green: #12995a;
+      --line: rgba(15, 36, 48, 0.11);
+      --line-hi: rgba(15, 36, 48, 0.2);
+      --shadow-sm: 0 2px 8px rgba(6, 20, 40, 0.05);
+      --shadow-md: 0 14px 36px -14px rgba(6, 20, 40, 0.12);
+      --shadow-lg: 0 28px 64px -20px rgba(6, 20, 40, 0.2);
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 74px; background: var(--bg); color: var(--ink); font-family: 'Figtree', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { overflow-x: hidden; line-height: 1.45; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .w { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+    /* Navigation: Projects, Services, Book Calls with Us */
+    .nav-bar {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-in { display: flex; align-items: center; height: 68px; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.08rem; letter-spacing: -0.02em; color: var(--navy-950); }
+    .brand small { display: block; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); line-height: 1; margin-top: 2px; }
+
+    .nav-menu { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+    .nav-dd { position: relative; }
+    .nav-link {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 8px 14px; border-radius: 999px; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft);
+      transition: all 0.16s ease;
+    }
+    .nav-link:hover, .nav-link.on { color: var(--teal); background: var(--cyan-soft); }
+
+    .dd-panel {
+      display: none; position: absolute; top: calc(100% + 8px); right: 0;
+      min-width: 290px; padding: 8px; background: #fff;
+      border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-lg);
+    }
+    .nav-dd:hover .dd-panel, .nav-dd:focus-within .dd-panel { display: block; }
+    .dd-panel a {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 9px 12px; border-radius: 10px; font-size: 0.86rem; font-weight: 500; color: var(--ink);
+    }
+    .dd-panel a:hover { background: var(--cyan-soft); color: var(--teal); }
+    .dd-panel small { font-size: 0.72rem; color: var(--ink-muted); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 20px; border-radius: 999px; font-size: 0.88rem; font-weight: 700;
+      border: 1px solid transparent; cursor: pointer; transition: all 0.18s ease;
+    }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-primary:hover { background: #06636b; transform: translateY(-1px); }
+    .btn-outline { background: #fff; color: var(--ink); border-color: var(--line-hi); }
+    .btn-outline:hover { border-color: var(--teal); color: var(--teal); background: var(--cyan-soft); }
+    .btn-light { background: #fff; color: var(--navy-950); }
+    .btn-light:hover { background: #e8f6f8; }
+
+    .mob-btn { display: none; margin-left: auto; background: #fff; border: 1px solid var(--line-hi); border-radius: 10px; padding: 8px 13px; font-weight: 700; font-size: 0.86rem; cursor: pointer; }
+
+    /* Hero + Interactive Isometric Infographic */
+    .hero {
+      padding: 44px 0 58px;
+      background:
+        radial-gradient(ellipse 85% 55% at 50% 0%, #e1f4fa 0%, rgba(255,255,255,0) 70%),
+        linear-gradient(180deg, #f6fbfe 0%, #ffffff 70%);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-top { text-align: center; max-width: 780px; margin: 0 auto 20px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px; border-radius: 999px;
+      background: var(--cyan-soft); border: 1px solid rgba(8, 122, 132, 0.2);
+      color: var(--teal); font-size: 0.75rem; font-weight: 600; margin-bottom: 14px;
+    }
+    .badge i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); display: block; }
+    .hero h1 { font-size: clamp(2.1rem, 4.8vw, 3.6rem); font-weight: 800; line-height: 1.07; letter-spacing: -0.03em; color: var(--navy-950); margin-bottom: 10px; }
+    .hero h1 em { font-style: normal; color: var(--teal); }
+    .hero-top p { font-size: 1.05rem; color: var(--ink-soft); }
+
+    .pill-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px 0 24px; }
+    .pill {
+      padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line);
+      background: #fff; color: var(--ink-soft); font-size: 0.84rem; font-weight: 600;
+      cursor: pointer; transition: all 0.16s ease; box-shadow: var(--shadow-sm);
+    }
+    .pill:hover { border-color: var(--teal); color: var(--ink); }
+    .pill.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+
+    .iso-stage {
+      background: #fff; border: 1px solid var(--line-hi); border-radius: 24px;
+      box-shadow: var(--shadow-lg); padding: 20px; overflow: hidden;
+    }
+    .iso-grid { display: grid; grid-template-columns: 270px 1fr 270px; gap: 14px; align-items: center; }
+    .iso-col { display: flex; flex-direction: column; gap: 12px; }
+    .callout {
+      padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line);
+      background: var(--bg-soft); cursor: pointer; transition: all 0.2s ease;
+    }
+    .callout:hover, .callout.lit {
+      background: #fff; border-color: var(--teal);
+      transform: translateY(-1px);
+    }
+    .c-tag {
+      display: inline-block; padding: 3px 10px; border-radius: 999px;
+      font-size: 0.71rem; font-weight: 700; color: #fff; margin-bottom: 8px;
+    }
+    .callout h4 { font-size: 0.94rem; color: var(--navy-950); margin-bottom: 3px; }
+    .callout p { font-size: 0.8rem; color: var(--ink-soft); line-height: 1.35; }
+    .iso-svg-box {
+      background: linear-gradient(180deg, #f4f9fd 0%, #eef5fb 100%);
+      border: 1px solid var(--line); border-radius: 18px; padding: 10px;
+    }
+    .iso-svg-box svg { width: 100%; height: auto; display: block; }
+    @keyframes dashFlow { to { stroke-dashoffset: -36; } }
+    .pulse-flow { stroke-dasharray: 6 6; animation: dashFlow 2.2s linear infinite; }
+
+    /* Sections */
+    .sec { padding: 68px 0; }
+    .sec.soft { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 680px; margin-bottom: 28px; }
+    .sec-head.center { text-align: center; margin-left: auto; margin-right: auto; }
+    .sec-eye { display: inline-block; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--teal); margin-bottom: 8px; }
+    .sec-head h2 { font-size: clamp(1.75rem, 3.4vw, 2.45rem); font-weight: 800; letter-spacing: -0.025em; color: var(--navy-950); margin-bottom: 8px; }
+    .sec-head p { font-size: 1rem; color: var(--ink-soft); }
+
+    /* Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+    /* As-Is Uncropped Image Frames */
+    .asis-frame {
+      background: #fff; border: 1px solid var(--line-hi); border-radius: 18px;
+      padding: 12px; box-shadow: var(--shadow-md); margin-bottom: 18px;
+    }
+    .asis-frame img { width: 100%; height: auto; display: block; border-radius: 12px; }
+    .asis-cap {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 10px 6px 2px; font-size: 0.82rem; color: var(--ink-soft); font-weight: 600;
+    }
+    .ojas-pair { display: grid; grid-template-columns: 1.32fr 0.88fr; gap: 18px; align-items: start; }
+    .pench-pair { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; align-items: start; }
+
+    /* Fallback 3-Terrain Visual Cards */
+    .terrain-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .t-panel {
+      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+      background: #fff; box-shadow: var(--shadow-md); display: flex; flex-direction: column;
+    }
+    .t-art svg { width: 100%; height: auto; display: block; }
+    .t-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 14px 16px; border-top: 1px solid var(--line); }
+    .t-chip { font-size: 0.76rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--bg-soft); border: 1px solid var(--line); color: var(--ink); }
+    .t-impact { padding: 11px 16px; background: var(--navy-950); color: #fff; font-size: 0.82rem; font-weight: 600; margin-top: auto; display: flex; justify-content: space-between; align-items: center; }
+    .t-impact span { color: #6feaf5; }
+
+    .arch-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+    .arch-box {
+      display: flex; align-items: center; gap: 14px;
+      background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow-sm);
+    }
+    .arch-ic { width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; display: grid; place-items: center; background: var(--cyan-soft); color: var(--teal); }
+    .arch-box strong { display: block; font-size: 0.96rem; color: var(--navy-950); margin-bottom: 2px; }
+    .arch-box span { font-size: 0.82rem; color: var(--ink-soft); }
+
+    /* Project Cards */
+    .p-card {
+      position: relative; border-radius: 20px; overflow: hidden; min-height: 300px;
+      border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 24px; color: #fff; box-shadow: var(--shadow-md); transition: transform 0.2s ease;
+    }
+    .p-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    .p-card .p-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .p-card::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(6,20,40,0.08) 0%, rgba(6,20,40,0.78) 60%, rgba(6,20,40,0.96) 100%);
+    }
+    .p-card > *:not(.p-bg) { position: relative; z-index: 2; }
+    .p-top { align-self: flex-start; margin-bottom: auto; padding: 5px 12px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; background: rgba(6, 20, 40, 0.72); border: 1px solid rgba(255,255,255,0.25); color: #7ff0f8; }
+    .p-top.prop { color: #ffc185; }
+    .p-card h3 { font-size: 1.38rem; margin-bottom: 6px; }
+    .p-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .p-stats span { font-size: 0.74rem; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.2); font-weight: 600; }
+
+    /* Visual Service Cards */
+    .s-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 20px;
+      display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow-sm); transition: all 0.18s ease;
+    }
+    .s-card:hover { border-color: var(--teal); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .s-ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--cyan-soft); color: var(--teal); }
+    .s-card h3 { font-size: 1.04rem; color: var(--navy-950); }
+    .s-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+    .s-chips span { font-size: 0.73rem; padding: 3px 9px; border-radius: 999px; background: var(--bg-soft); color: var(--ink-soft); border: 1px solid var(--line); }
+
+    .rules-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+    .rule-tile {
+      background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px;
+      box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 8px;
+    }
+    .rule-tile .num { font-size: 0.72rem; font-weight: 700; color: var(--teal); }
+    .rule-tile strong { font-size: 0.94rem; color: var(--navy-950); }
+    .rule-tile span { font-size: 0.8rem; color: var(--ink-soft); }
+
+    /* Dark Featured Showcase */
+    .dark-hero {
+      background: radial-gradient(circle at 80% 25%, rgba(0, 184, 204, 0.24), transparent 50%), linear-gradient(135deg, var(--navy-950), var(--navy-900));
+      border-radius: 24px; padding: 44px; color: #fff; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .dark-hero h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 10px; }
+    .dark-hero p { color: #bdd2e4; margin-bottom: 22px; }
+    .d-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .d-kpi { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 16px; }
+    .d-kpi b { display: block; font-size: 1.55rem; color: #fff; }
+    .d-kpi span { font-size: 0.78rem; color: #9dc0d8; }
+
+    /* Subpages */
+    .sub-hero { padding: 44px 0 32px; background: linear-gradient(160deg, var(--cyan-soft), #fff); border-bottom: 1px solid var(--line); }
+    .bc { font-size: 0.82rem; color: var(--ink-muted); margin-bottom: 8px; }
+    .sub-hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); font-weight: 800; color: var(--navy-950); margin-bottom: 6px; }
+    .sub-hero p { font-size: 1.02rem; color: var(--ink-soft); max-width: 680px; }
+
+    .kpi-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 20px 0 26px; }
+    .kpi { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: var(--shadow-sm); }
+    .kpi.warn { background: #fff5ec; border-color: rgba(227, 104, 24, 0.35); }
+    .kpi b { display: block; font-size: 1.65rem; color: var(--navy-950); }
+    .kpi.warn b { color: var(--orange); }
+    .kpi span { font-size: 0.82rem; color: var(--ink-soft); }
+
+    .full-visual { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line); }
+
+    .cmp-table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #fff; }
+    .cmp-table th, .cmp-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    .cmp-table th { background: var(--bg-soft); font-weight: 700; }
+    .cmp-table th:last-child, .cmp-table td:last-child { background: var(--cyan-soft); font-weight: 600; }
+
+    .tl-row { display: flex; gap: 8px; margin: 14px 0 26px; }
+    .tl-step { padding: 14px; border-radius: 12px; background: var(--bg-soft); border: 1px solid var(--line); font-weight: 700; font-size: 0.88rem; }
+    .tl-step:last-child { background: var(--navy-950); color: #fff; }
+    .tl-step small { display: block; font-size: 0.72rem; color: var(--ink-muted); font-weight: 500; }
+    .tl-step:last-child small { color: #8adce6; }
+
+    .budget-2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin-top: 12px; }
+    .b-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .b-item p { display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 600; margin-bottom: 5px; }
+    .b-bar { height: 8px; border-radius: 99px; background: var(--bg-soft); overflow: hidden; }
+    .b-bar i { display: block; height: 100%; background: var(--teal); border-radius: 99px; }
+    .b-tot { background: linear-gradient(150deg, var(--navy-950), var(--navy-900)); color: #fff; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+    .b-tot b { font-size: 2.4rem; }
+
+    .labs-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 16px 0; }
+    .lab-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+    .lab-box.feat { background: var(--cyan-soft); border-color: var(--teal); }
+    .lab-box .pr { font-size: 1.85rem; font-weight: 800; color: var(--navy-950); margin: 6px 0; }
+
+    /* Book a Call Section */
+    .book-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 24px; align-items: start; }
+    .quick-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; box-shadow: var(--shadow-sm); }
+    .quick-card small { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-muted); font-weight: 700; margin-bottom: 4px; }
+    .quick-card strong { font-size: 1rem; color: var(--navy-950); display: block; }
+    .copy-btn { margin-left: 8px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg-soft); font-size: 0.72rem; cursor: pointer; }
+    .copy-btn:hover { border-color: var(--teal); color: var(--teal); }
+
+    .book-form { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: var(--shadow-md); }
+    .topic-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .t-pick { padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-soft); font-size: 0.8rem; font-weight: 600; cursor: pointer; color: var(--ink-soft); }
+    .t-pick.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+    .fg { margin-bottom: 12px; }
+    .fg label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); margin-bottom: 5px; }
+    .fg input, .fg select, .fg textarea { width: 100%; padding: 10px 13px; border: 1px solid var(--line-hi); border-radius: 10px; font-size: 0.9rem; }
+
+    .about-grid { display: grid; grid-template-columns: minmax(250px, .74fr) minmax(0, 1.26fr); gap: clamp(28px, 6vw, 84px); align-items: start; }
+    .founder-card { overflow: hidden; background: var(--navy-950); color: #f1f6f2; border-radius: 16px; box-shadow: var(--shadow-md); }
+    .founder-card img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 22%; }
+    .founder-card-body { padding: 22px 24px 26px; }
+    .founder-card-body .mono { color: var(--cyan); font-size: .69rem; letter-spacing: .06em; }
+    .founder-card-body h2 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1; letter-spacing: -.03em; margin: 9px 0 7px; }
+    .founder-card-body p { color: #bdd0d9; font-size: .88rem; margin-bottom: 18px; }
+    .founder-card-body a { color: #fff; font-weight: 700; }
+    .founder-card-body a:hover { color: var(--cyan); }
+    .about-copy h2 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1; letter-spacing: -.04em; color: var(--navy-950); max-width: 14ch; margin-bottom: 18px; }
+    .about-copy > p { max-width: 65ch; color: var(--ink-soft); margin-bottom: 14px; }
+    .about-points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 26px; }
+    .about-point { border-top: 2px solid var(--teal); padding-top: 11px; }
+    .about-point strong { display: block; color: var(--navy-950); margin-bottom: 4px; }
+    .about-point span { display: block; color: var(--ink-soft); font-size: .84rem; }
+    .about-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .about-fact { border-top: 1px solid var(--line-hi); padding-top: 13px; }
+    .about-fact b { display: block; color: var(--navy-950); font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: 1.45rem; letter-spacing: -.03em; }
+    .about-fact span { color: var(--ink-soft); font-size: .82rem; }
+    @media (max-width: 1020px) { .about-grid { grid-template-columns: 1fr; } .founder-card { max-width: 460px; } }
+    @media (max-width: 720px) { .about-points, .about-facts { grid-template-columns: 1fr; } }
+
+    /* Footer */
+    .footer { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 48px 0 28px; font-size: 0.85rem; color: var(--ink-soft); }
+    .f-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 28px; margin-bottom: 28px; }
+    .f-grid h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--navy-950); margin-bottom: 10px; }
+    .f-grid a { display: block; padding: 3px 0; }
+    .f-grid a:hover { color: var(--teal); }
+    .f-bot { padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 0.78rem; color: var(--ink-muted); }
+
+    .toast { position: fixed; bottom: 20px; right: 20px; z-index: 90; background: var(--navy-950); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 0.82rem; opacity: 0; transform: translateY(10px); pointer-events: none; transition: all 0.2s ease; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1020px) {
+      .iso-grid, .dark-hero, .budget-2, .book-grid, .ojas-pair, .pench-pair { grid-template-columns: 1fr; }
+      .terrain-3, .arch-strip, .grid-3, .grid-4, .labs-4, .rules-5, .kpi-4 { grid-template-columns: repeat(2, 1fr); }
+      .f-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .nav-menu { display: none; position: absolute; top: 68px; left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; padding: 16px 24px 24px; border-bottom: 1px solid var(--line); max-height: 82vh; overflow-y: auto; }
+      .nav-menu.open { display: flex; }
+      .dd-panel { display: block; position: static; box-shadow: none; border: 0; padding: 0 0 0 12px; }
+      .mob-btn { display: inline-flex; }
+      .terrain-3, .arch-strip, .grid-2, .grid-3, .grid-4, .labs-4, .rules-5, .kpi-4, .f-grid { grid-template-columns: 1fr; }
+      .tl-row { flex-direction: column; }
+      .dark-hero { padding: 24px; }
+    }
+    /* ======================================================================
+       NOVATEY FIELD INSTRUMENT SKIN
+       A calmer, more editorial system for the existing content and routes.
+       ====================================================================== */
+    :root {
+      --bg: #f7f9f6;
+      --bg-soft: #eaf0ed;
+      --navy-950: #0c1f2a;
+      --navy-900: #173747;
+      --ink: #182c32;
+      --ink-soft: #506267;
+      --ink-muted: #7c8c8d;
+      --teal: #0a7c77;
+      --cyan: #48c0b2;
+      --cyan-soft: #e2f1ed;
+      --purple: #52677e;
+      --orange: #a45f45;
+      --pink: #7c6070;
+      --green: #4a8b70;
+      --line: rgba(24, 44, 50, 0.12);
+      --line-hi: rgba(24, 44, 50, 0.24);
+      --shadow-sm: 0 4px 12px -10px rgba(12, 31, 42, 0.28);
+      --shadow-md: 0 16px 34px -24px rgba(12, 31, 42, 0.32);
+      --shadow-lg: 0 24px 58px -34px rgba(12, 31, 42, 0.4);
+      --max: 1220px;
+    }
+
+    html { scroll-padding-top: 82px; background: var(--bg); }
+    body { background: var(--bg); line-height: 1.5; }
+    h1, h2, h3, h4 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    .skip-link { position: fixed; left: 18px; top: 12px; z-index: 100; padding: 9px 12px; background: var(--navy-950); color: #fff; border-radius: 6px; transform: translateY(-160%); transition: transform .2s ease; }
+    .skip-link:focus { transform: translateY(0); }
+
+    .nav-bar { background: rgba(247, 249, 246, 0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .nav-in { height: 76px; }
+    .brand { letter-spacing: -0.025em; }
+    .brand-mark { width: 42px; height: 38px; object-fit: contain; object-position: center; }
+    .brand small { letter-spacing: .06em; margin-top: 3px; }
+    .nav-link { padding: 8px 12px; border-radius: 7px; transition: color .18s ease, background .18s ease, transform .18s ease; }
+    .dd-panel { border-radius: 12px; }
+    .btn { padding: 11px 17px; border-radius: 7px; }
+    .btn-primary:hover { background: #086762; }
+    .btn-outline { background: transparent; }
+    .mob-btn { border-radius: 7px; background: transparent; }
+
+    .hero { padding: clamp(74px, 9vw, 120px) 0 82px; background: radial-gradient(circle at 88% 0%, rgba(72, 192, 178, .2), transparent 30%), linear-gradient(180deg, #edf4f0 0%, var(--bg) 78%); position: relative; overflow: hidden; }
+    .hero-top { text-align: left; max-width: 760px; margin: 0 0 34px; }
+    .badge { padding: 6px 0; border-radius: 0; background: transparent; border: 0; border-bottom: 1px solid rgba(10, 124, 119, .35); font-size: .72rem; margin-bottom: 18px; letter-spacing: .04em; }
+    .hero h1 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(3.2rem, 7vw, 6rem); font-weight: 700; line-height: .96; letter-spacing: -.035em; max-width: 9ch; margin-bottom: 18px; }
+    .hero-top p { font-size: 1.08rem; max-width: 58ch; }
+    .pill-row { justify-content: flex-start; gap: 7px; margin: 24px 0 28px; }
+    .pill { padding: 7px 12px; border-radius: 7px; background: rgba(255,255,255,.42); border-color: var(--line-hi); box-shadow: none; }
+    .iso-stage { background: rgba(255,255,255,.58); border-radius: 16px; padding: 18px; box-shadow: var(--shadow-lg); }
+    .iso-grid { grid-template-columns: .82fr 1.3fr .92fr; gap: 20px; }
+    .callout { padding: 14px 15px; border-radius: 10px; background: rgba(234, 240, 237, .76); }
+    .callout:hover, .callout.lit { border-color: var(--teal); }
+    .c-tag { padding: 3px 8px; border-radius: 5px; font-size: .69rem; }
+    .iso-svg-box { background: rgba(247, 249, 246, .72); border: 0; border-radius: 12px; padding: 8px; }
+
+    .sec { padding: clamp(80px, 10vw, 132px) 0; }
+    .sec.soft { background: var(--bg-soft); border-top: 0; border-bottom: 0; }
+    .sec-head { max-width: 760px; margin-bottom: 34px; }
+    .sec-head.center { text-align: left; margin-left: 0; margin-right: auto; }
+    .sec-eye { text-transform: none; letter-spacing: .06em; font-size: .7rem; margin-bottom: 10px; }
+    .sec-head h2 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2rem, 4vw, 3.15rem); line-height: 1.02; letter-spacing: -.03em; max-width: 17ch; }
+    .sec-head p { max-width: 65ch; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+
+    .asis-frame { border-radius: 14px; padding: 10px; box-shadow: var(--shadow-md); }
+    .asis-cap { padding: 10px 4px 2px; font-size: .8rem; }
+    .t-panel { border-radius: 14px; box-shadow: none; }
+    .p-card { min-height: 330px; border-radius: 14px; padding: 22px; box-shadow: none; transition: transform .2s ease, box-shadow .2s ease; }
+    .p-card:hover { box-shadow: var(--shadow-md); }
+    .p-top { padding: 5px 9px; border-radius: 5px; color: #9be9df; }
+    .p-stats span { padding: 4px 8px; border-radius: 5px; }
+    .s-card { background: transparent; border-color: var(--line-hi); border-radius: 14px; box-shadow: none; }
+    .s-card:hover { background: rgba(255,255,255,.62); box-shadow: none; }
+    .s-ic { width: 38px; height: 38px; border-radius: 8px; }
+    .rule-tile { background: transparent; border-radius: 10px; box-shadow: none; }
+
+    .dark-hero { background: radial-gradient(circle at 86% 15%, rgba(72, 192, 178, .16), transparent 34%), var(--navy-950); border-radius: 16px; box-shadow: none; border: 1px solid rgba(255,255,255,.08); }
+    .sub-hero { padding: 62px 0 42px; background: var(--bg-soft); }
+    .sub-hero h1 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: .98; letter-spacing: -.03em; }
+    .kpi { border-radius: 10px; box-shadow: none; }
+    .cmp-table { border-radius: 12px; }
+    .tl-step { border-radius: 8px; }
+    .b-box { border-radius: 12px; }
+    .b-tot { background: var(--navy-950); border-radius: 12px; }
+    .lab-box { border-radius: 10px; }
+    .quick-card { border-radius: 12px; box-shadow: none; }
+    .book-form { border-radius: 14px; box-shadow: none; }
+    .t-pick { border-radius: 7px; }
+    .fg input, .fg select, .fg textarea { border-radius: 8px; background: var(--bg); color: var(--ink); transition: border-color .18s ease, box-shadow .18s ease; }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(10, 124, 119, .14); }
+
+    .footer { background: var(--navy-950); border-top-color: rgba(255,255,255,.08); color: #b6c9c6; }
+    .f-grid h4 { color: #f1f6f2; }
+    .f-grid a { color: #d7e8e4; }
+    .f-grid a:hover { color: var(--cyan); }
+    .f-bot { border-top-color: rgba(255,255,255,.12); color: #91aaa7; }
+    .footer > .w > .f-grid > div:first-child strong { color: #f1f6f2 !important; }
+    .toast { border-radius: 7px; }
+    .copy-btn, .t-pick { transition: background .18s ease, color .18s ease, border-color .18s ease, transform .18s ease; }
+    .btn:active, .pill:active, .t-pick:active, .copy-btn:active { transform: translateY(1px) scale(.99); }
+    :root { --ease-out-expo: cubic-bezier(.16, 1, .3, 1); }
+    #app.route-enter { animation: routeEnter .46s var(--ease-out-expo) both; }
+    @keyframes routeEnter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .iso-stage { perspective: 1000px; }
+    .iso-svg-box { transform: translate3d(calc(var(--mx, 0) * 8px), calc(var(--my, 0) * 6px), 0); transition: transform .28s var(--ease-out-expo); }
+    .signal-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 14px; padding: 13px 4px 0; border-top: 1px solid var(--line-hi); color: var(--ink-soft); font-size: .75rem; }
+    .signal-kicker { color: var(--teal); font-size: .66rem; letter-spacing: .04em; }
+    .signal-item { display: inline-flex; align-items: center; gap: 7px; }
+    .signal-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal); animation: signalPulse 1.8s ease-in-out infinite; }
+    @keyframes signalPulse { 0%, 100% { opacity: .45; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.15); } }
+    .reveal-target { opacity: 1; transform: none; }
+    .reveal-target.reveal-in { animation: revealIn .65s var(--ease-out-expo) both; animation-delay: calc(var(--i, 0) * 55ms); }
+    @keyframes revealIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    .evidence-section { padding: clamp(80px, 10vw, 132px) 0; background: var(--navy-950); color: #f1f6f2; }
+    .evidence-head { max-width: 760px; margin-bottom: 32px; }
+    .evidence-head h2 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2rem, 4vw, 3.15rem); line-height: 1.02; letter-spacing: -.03em; margin: 8px 0 10px; }
+    .evidence-head p { max-width: 65ch; color: #b6c9c6; }
+    .evidence-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .evidence-card { margin: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; background: #173747; }
+    .evidence-card.featured { grid-column: 1 / -1; }
+    .evidence-card img { display: block; width: 100%; height: auto; background: #f3f4ef; }
+    .evidence-card figcaption { display: grid; grid-template-columns: auto 1fr; gap: 12px; padding: 12px 14px; color: #d6e6e2; font-size: .8rem; }
+    .evidence-card figcaption .mono { color: var(--cyan); font-size: .68rem; }
+    .join-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(360px, 1.1fr); gap: clamp(28px, 6vw, 84px); align-items: start; }
+    .join-card { background: var(--navy-950); color: #f1f6f2; border-radius: 14px; padding: clamp(24px, 4vw, 38px); }
+    .join-card > span { color: var(--cyan); font-size: .68rem; letter-spacing: .06em; }
+    .join-card h2 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2rem, 4vw, 3rem); line-height: 1; margin: 12px 0 24px; letter-spacing: -.03em; }
+    .role-list { display: grid; gap: 0; margin-bottom: 26px; }
+    .role-list > div { display: grid; gap: 4px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,.15); }
+    .role-list strong { font-size: .96rem; }
+    .role-list span { color: #b6c9c6; font-size: .84rem; }
+    .join-note { display: grid; gap: 8px; max-width: 480px; padding-top: 18px; border-top: 1px solid var(--line-hi); color: var(--ink-soft); }
+    .join-note strong { color: var(--navy-950); }
+    @media (max-width: 720px) {
+      .signal-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+      .signal-kicker { grid-column: 1 / -1; }
+      .signal-item { font-size: .7rem; }
+      .evidence-grid { grid-template-columns: 1fr; }
+      .evidence-card.featured { grid-column: auto; }
+      .join-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .iso-svg-box { transform: none !important; }
+    }
+
+  </style>
+</head>
+<body data-page="about">
+
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ic-ant" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 12v9m-4 0h8M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm-4.9-5.5a7 7 0 0 0 0 7m9.8-7a7 7 0 0 1 0 7M4.2 3.8a11 11 0 0 0 0 12.4m15.6-12.4a11 11 0 0 1 0 12.4"/></symbol>
+      <symbol id="ic-eye" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <symbol id="ic-cam" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.6-2.7A1 1 0 0 1 21 8.2v7.6a1 1 0 0 1-1.4.9L15 14M4 6h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/></symbol>
+      <symbol id="ic-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="9.5" width="5" height="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></symbol>
+      <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8m10.6 10.6 1.8 1.8M2 12h2.5m15 0H22M4.9 19.1l1.8-1.8m10.6-10.6 1.8-1.8"/></symbol>
+      <symbol id="ic-gear" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7.4-3a7.6 7.6 0 0 0-.1-1l2-1.5-2-3.4-2.3.9a7.3 7.3 0 0 0-1.7-1l-.4-2.5H9.1l-.4 2.5a7.3 7.3 0 0 0-1.7 1l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 2l-2 1.5 2 3.4 2.3-.9a7.3 7.3 0 0 0 1.7 1l.4 2.5h5.8l.4-2.5a7.3 7.3 0 0 0 1.7-1l2.3.9 2-3.4-2-1.5c.1-.3.1-.7.1-1Z"/></symbol>
+      <symbol id="ic-lab" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6m-5 0v5.2l-4.7 8.4A2 2 0 0 0 7 19.5h10a2 2 0 0 0 1.7-2.9L14 8.2V3"/></symbol>
+      <symbol id="ic-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 0v6h6M8 13h8m-8 4h5"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Navigation Panel: Projects | Services | Book Calls with Us -->
+  <header class="nav-bar">
+    <div class="w nav-in">
+      <a href="#home" class="brand" aria-label="Novatey Labs Home">
+        <img class="brand-mark" src="assets/novatey-logo.png" alt="" width="42" height="38" decoding="async">
+        <div>
+          Novatey Labs
+          <small>Private Limited</small>
+        </div>
+      </a>
+
+      <button class="mob-btn" id="mobBtn" aria-label="Menu" aria-expanded="false">Menu</button>
+      <nav class="nav-menu" id="navMenu"></nav>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="w">
+      <div class="f-grid">
+        <div>
+          <strong style="font-size:1.05rem;color:var(--navy-950);display:block;margin-bottom:6px;">Novatey Labs Private Limited</strong>
+          <p style="max-width:290px;">Custom electronics, off-grid solar power, and wireless software for real-world connected systems.</p>
+          <a href="about.html" style="display:inline-block;margin-top:10px;color:var(--teal);font-weight:700;">About us →</a>
+        </div>
+        <div>
+          <h4>Projects</h4>
+          <a href="#project-secmol">SECMOL &amp; Ladakh Villages</a>
+          <a href="#project-ojas">Project OJAS · Thar</a>
+          <a href="#project-tiger">T.I.G.E.R. · Pench</a>
+          <a href="#project-gorewada">Gorewada Zoo · DPR</a>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="#service-remote-connectivity">Remote Connectivity</a>
+          <a href="#service-surveillance">Surveillance &amp; AI</a>
+          <a href="#service-off-grid-power">Off-Grid Solar</a>
+          <a href="#service-innovation-labs">Innovation Labs</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Phyang Village, Leh, Ladakh – 194101</p>
+          <a href="tel:+917720922973">+91 77209-22973</a>
+          <a href="tel:+919754554944">+91 97545-54944</a>
+          <a href="mailto:novateylabsprojects@gmail.com">novateylabsprojects@gmail.com</a>
+        </div>
+      </div>
+      <div class="f-bot mono">
+        <span>CIN: U61202JK2025PTC017248</span>
+        <span>© 2026 Novatey Labs Pvt. Ltd.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =========================================================================
+       IMAGE ASSETS (Supports .png, .jpg, .jpeg automatically or pasted base64)
+       ========================================================================= */
+    var IM = {
+      extreme_terrains: "assets/extreme-terrains.png", // 3-terrain infographic banner
+      core_service_portfolio: "assets/core-service-portfolio.png", // Core service portfolio visual
+      ladakh_dish_1:    "assets/ladakh-dish-1.png",    // Dual dishes on snow ridge
+      ladakh_dish_2:    "assets/ladakh-dish-2.png",    // Single dish in snowstorm (Fatehrakh IS)
+      ladakh_stupa:     "assets/ladakh-ice-stupa.png", // Ladakh Ice Stupa
+      secmol_ant:       "assets/secmol-antennas.png",  // Fig 4, Fig 5, Fig 6 composite
+      secmol_map:       "assets/secmol-terrain.png",   // SECMOL & Rumchung Google Earth
+      tarchit_map:      "assets/tarchit-terrain.png",  // Liktsey & Tarchit Google Earth
+      ojas_school:      "assets/ojas-school.png",      // RRGS Thar desert school aerial
+      ojas_board:       "assets/ojas-board.png",       // Project OJAS 25th Dec, 25 corkboard
+      pench_cover:      "assets/pench/pench-01.png",   // T.I.G.E.R. Page 1 forest cover
+      pench_heatmap:    "assets/pench/pench-05.png",   // T.I.G.E.R. Page 5 surveyed RF coverage
+      pench_los:        "assets/pench-los-model.png",  // T.I.G.E.R. Page 5 bottom 3D LoS radial model
+      gor:              "assets/gorewada-plan.png"     // Gorewada master plan
+    };
+
+    var EMAIL = "novateylabsprojects@gmail.com";
+
+    function ic(id) { return '<svg width="22" height="22" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
+
+    function smartErr(el, fallbackHtml) {
+      if (!el.dataset.step) {
+        el.dataset.step = "jpg";
+        el.src = el.src.replace(/\.(png|jpeg)$/i, ".jpg");
+        return;
+      }
+      if (el.dataset.step === "jpg") {
+        el.dataset.step = "jpeg";
+        el.src = el.src.replace(/\.jpg$/i, ".jpeg");
+        return;
+      }
+      var wrap = document.createElement("div");
+      wrap.innerHTML = fallbackHtml;
+      el.parentNode.replaceChild(wrap.firstChild, el);
+    }
+    window.smartErr = smartErr;
+
+    function asIsFrame(key, caption, alt, fallbackSvg) {
+      var src = IM[key];
+      var fb = fallbackSvg || '<div style="padding:36px 20px;border-radius:12px;background:linear-gradient(135deg,#091d3a,#087a84);color:#fff;text-align:center;font-weight:600;">' + alt + '<div style="font-size:0.78rem;opacity:0.8;margin-top:6px;">Place image at ' + src + '</div></div>';
+      return '<div class="asis-frame">'
+        + '<img src="' + src + '" alt="' + alt + '" loading="lazy" decoding="async" onerror="smartErr(this, \'' + fb.replace(/'/g, "\\'") + '\')">'
+        + '<div class="asis-cap"><span>' + caption + '</span><span class="mono" style="color:var(--teal);font-size:0.74rem;">AS-IS PROJECT VISUAL</span></div>'
+        + '</div>';
+    }
+
+    var SERVICES = [
+      { id: "remote-connectivity", t: "Remote Connectivity", i: "ic-ant", chips: ["PtP Backhaul", "PtMP Mesh", "6.9 km+"], d: ["Directional PtP links across km", "PtMP cluster distribution", "Mesh networks for scattered sites", "Terrain repeater towers", "Solar-powered resilient links"], r: ["secmol", "ojas", "tiger"] },
+      { id: "site-analysis", t: "Site Surveys & GIS", i: "ic-eye", chips: ["LoS Study", "Elevation DEM", "RF Audit"], d: ["On-ground terrain & LoS verification", "RF interference & spectrum study", "GIS digital elevation mapping", "Best route from nearest source", "Worst-month power checks"], r: ["secmol", "ojas", "gorewada"] },
+      { id: "surveillance", t: "Surveillance & AI CCTV", i: "ic-cam", chips: ["AI PTZ", "24×7 NVR", "30–60s Alert"], d: ["Custom 24×7 wireless CCTV", "AI-enabled wildlife & intrusion PTZ", "Control wall, NVR & logging", "Mobile alerts for field teams"], r: ["ojas", "tiger"] },
+      { id: "iot-automation", t: "Industrial IoT & Alerts", i: "ic-chip", chips: ["Fire Sensors", "Telemetry", "5–10m Dispatch"], d: ["Fire & environmental sensors", "Remote link health diagnostics", "Automated ranger alert routing", "Low-bandwidth sensor mesh"], r: ["tiger"] },
+      { id: "off-grid-power", t: "Off-Grid Solar Power", i: "ic-sun", chips: ["Worst-Month", "10–30 W RF", "Multi-Day"], d: ["Worst-month solar array sizing", "Multi-day battery backup", "Lightning & surge protection", "Ultra-efficient 10–30 W nodes"], r: ["secmol", "tiger"] },
+      { id: "hardware-development", t: "Hardware & Product R&D", i: "ic-gear", chips: ["Custom PCB", "Embedded FW", "IP67/Snow"], d: ["Custom PCB & enclosure R&D", "Embedded microcontroller firmware", "Cloud & local dashboards", "Dust, heat, snow & ice resilience"], r: ["secmol", "tiger"] },
+      { id: "innovation-labs", t: "School Innovation Labs", i: "ic-lab", chips: ["Grades 1–12", "₹2L–₹16L+", "Drones & AI"], d: ["Lab layout & hardware kits", "Electronics, IoT, AI & robotics", "Installation & functional tests", "Documentation & teacher session"], r: [], x: "labs" },
+      { id: "consulting", t: "Tech & IPR Consulting", i: "ic-doc", chips: ["DPRs", "Feasibility", "Patents"], d: ["Detailed Project Reports (DPR)", "Connectivity feasibility studies", "NGO & Forest Dept collaboration", "IPR & patent consulting"], r: ["gorewada", "tiger"] }
+    ];
+
+    var PROJECTS = [
+      {
+        id: "tiger", t: "T.I.G.E.R. at Pench", w: "Pench (Indira Priyadarshini) Tiger Reserve, Maharashtra",
+        st: "Proposed · Phase 1 DPR", img: "pench_cover", chips: ["741 sq. km", "400–500 Cams", "₹93.83 L"],
+        gallery: [
+          ["assets/pench/pench-02.png", "Landscape context: 39 villages, approximately 80,000 residents, and 741 sq. km of proposed coverage.", "Pench landscape and community context"],
+          ["assets/pench/pench-03.png", "Connected system: field detection, wireless backhaul, control room, and ranger action.", "Pench connected system architecture"],
+          ["assets/pench/pench-04.png", "Remote camera sites combine sensing, off-grid power, and weather-ready connectivity.", "Pench remote camera site concept"],
+          ["assets/pench/pench-05.png", "Surveyed RF coverage, line-of-sight modeling, and first-phase planning estimates.", "Pench surveyed RF coverage and network planning"],
+          ["assets/pench/pench-06.png", "Indicative deployment sequence from validated sites to trained operations.", "Pench deployment sequence"],
+          ["assets/pench/pench-07.png", "Detection-to-follow-up workflow targeting a 5 to 10 minute response window.", "Pench incident response workflow"],
+          ["assets/pench/pench-08.png", "How earlier, clearer information supports Forest Department field decisions.", "Pench operational decision support"],
+          ["assets/pench/pench-09.png", "First-phase estimate of ₹93.83 lakh including GST.", "Pench first-phase estimate"],
+          ["assets/pench/pench-10.png", "Decision path from stakeholder confirmation through validation, clearances, and execution.", "Pench decision path"]
+        ],
+        h: [["741 sq. km", "Full target landscape"], ["400–500", "AI PTZ cameras"], ["20–25", "Repeater towers"], ["5–10 min", "Target response (vs 2–4h)"]],
+        b: function() {
+          var bars = [["Network, cameras & power", 26.70], ["Control room", 11.06], ["Civil works", 29.97], ["Contingency", 5.42], ["Implementation", 20.69]];
+          return asIsFrame("pench_cover", "T.I.G.E.R. Project Proposal Cover — Pench Tiger Reserve", "T.I.G.E.R. Pench Proposal Cover")
+            + '<div class="kpi-4"><div class="kpi warn"><b>2–4 hrs</b><span>Current patrol lag</span></div><div class="kpi warn"><b>5–10 min</b><span>T.I.G.E.R. target</span></div><div class="kpi"><b>-26 to -67 dBm</b><span>Modelled RF signal</span></div><div class="kpi"><b>429–859 Mbps</b><span>Modelled link capacity</span></div></div>'
+            + '<h2 style="font-size:1.35rem;margin-bottom:12px;">Surveyed RF Coverage &amp; Link Modeling (DPR Page 5)</h2>'
+            + '<div class="pench-pair">'
+            +   asIsFrame("pench_heatmap", "Modelled RF Signal Coverage Across Surveyed Pench Sites (-26 to -67 dBm)", "Pench RF signal strength heatmap")
+            +   asIsFrame("pench_los", "3D Line-of-Sight & Elevation Profile Modeling (6.9 km Max Cluster Link)", "Pench 3D line-of-sight radial link model")
+            + '</div>'
+            + '<h2 style="font-size:1.35rem;margin:20px 0 8px;">Incident Workflow &amp; 12-Month Rollout</h2>'
+            + '<div class="tl-row"><div class="tl-step" style="flex:1"><small>0–30 sec</small>Detect</div><div class="tl-step" style="flex:1"><small>30–60 sec</small>Alert Ranger</div><div class="tl-step" style="flex:1"><small>1–5 min</small>Dispatch</div><div class="tl-step" style="flex:1"><small>5–10 min</small>Confirm &amp; Log</div></div>'
+            + '<div class="tl-row"><div class="tl-step" style="flex:1"><small>1 mo</small>Survey</div><div class="tl-step" style="flex:3"><small>3 mo</small>Civil &amp; Power</div><div class="tl-step" style="flex:6"><small>6 mo</small>Tech Deploy</div><div class="tl-step" style="flex:2"><small>2 mo</small>Training</div></div>'
+            + '<h2 style="font-size:1.35rem;margin:20px 0 8px;">First Phase Estimate (incl. 18% GST)</h2>'
+            + '<div class="budget-2"><div class="b-box">' + bars.map(function(x){ return '<div class="b-item"><p><span>' + x[0] + '</span><span>₹' + x[1].toFixed(2) + ' L</span></p><div class="b-bar"><i style="width:' + Math.round(x[1]/29.97*100) + '%"></i></div></div>'; }).join('') + '</div>'
+            + '<div class="b-tot"><span style="color:#8adce6;font-size:0.82rem;">Direct ₹80.65 L + GST ₹13.18 L</span><b>₹93.83 L</b><span class="mono" style="font-size:0.8rem;color:#c2d7e8;">Exact: ₹93,83,428</span></div></div>';
+        }
+      },
+      {
+        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh (3,207–4,594 m)",
+        st: "Field Work & Survey", img: "ladakh_dish_1",
+        chips: ["3,207–4,594 m", "Ice Stupa · Mountain Top", "Rumchung & Tarchit"],
+        h: [["3,609 m", "SECMOL Mountain Top"], ["4,594 m", "Tarchit Top Relay"], ["3,448 m", "Rumchung Village"], ["3,939 m", "Tarchit Village"]],
+        b: function() {
+          return '<div class="grid-3" style="align-items:start;">'
+            +   asIsFrame("ladakh_dish_1", "Mountain-top directional repeater antennas", "Dual directional dish antennas on mountain top repeater")
+            +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site operating in snowfall", "Single directional antenna operating in Ladakh snowstorm")
+            +   asIsFrame("ladakh_stupa", "High-altitude Ice Stupa site, Ladakh", "Ladakh Ice Stupa in snow")
+            + '</div>'
+            + asIsFrame("secmol_ant", "Fig 4: Antenna at AAB · Fig 5: Mountain-top repeater · Fig 6: Fatehrakh IS site", "SECMOL & Ladakh antenna composite Fig 4, Fig 5, Fig 6")
+            + asIsFrame("secmol_map", "Jio Tower (3,314 m) -> SECMOL Campus (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL Campus, Mountain Top, and Rumchung Village")
+            + asIsFrame("tarchit_map", "Liktsey Jio Tower (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey Jio Tower, Tarchit Top, and Tarchit Village")
+            + '<div class="rules-5" style="margin-top:20px;">'
+            + '<div class="rule-tile"><span class="mono num">SECMOL</span><strong>Campus Site</strong><span>34°07\'52"N 77°26\'36"E · 3,207 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">PEAK 01</span><strong>SECMOL Mountain Top</strong><span>34°07\'49"N 77°25\'37"E · 3,609 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">VILLAGE 01</span><strong>Rumchung Cell Site</strong><span>34°06\'42"N 77°23\'40"E · 3,448 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">PEAK 02</span><strong>Tarchit Top Relay</strong><span>33°42\'51"N 77°56\'14"E · 4,594 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">VILLAGE 02</span><strong>Tarchit Cell Site</strong><span>33°42\'03"N 77°56\'13"E · 3,939 m</span></div>'
+            + '</div>';
+        }
+      },
+      {
+        id: "ojas", t: "Project OJAS", w: "RRGS (CITTA INDIA), Kanoi, Jaisalmer", st: "Completed · Jan 2026", img: "ojas_school", chips: ["7 Yrs Offline -> 3 Days", "Thar Desert", "24×7 CCTV"],
+        h: [["7 Years", "Offline before OJAS"], ["2 Weeks", "On-site RF survey"], ["3 Days", "Link installation"], ["24×7", "Wireless campus CCTV"]],
+        b: function() {
+          return '<div class="ojas-pair">'
+            +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School (RRGS), Kanoi, Jaisalmer", "Aerial view of Rajkumari Ratnavati Girls School in the Thar desert")
+            +   asIsFrame("ojas_board", "Project OJAS Engineering Planning Wall · 25th Dec, 25", "Project OJAS corkboard with campus floor plan, AP zones, water tower link, and 5G RF readings")
+            + '</div>'
+            + '<h2 style="font-size:1.35rem;margin:18px 0 12px;">Directional RF vs. LiFi (Engineering Comparison)</h2>'
+            + '<div style="overflow-x:auto;"><table class="cmp-table"><tr><th>Parameter</th><th>LiFi</th><th>Directional RF (Novatey)</th></tr>'
+            + '<tr><td>Outdoor range</td><td>Tens to few hundred metres</td><td>Hundreds of metres to tens of km</td></tr>'
+            + '<tr><td>Dust &amp; sun</td><td>Degrades signal; frequent cleaning</td><td>Resilient; periodic alignment</td></tr>'
+            + '<tr><td>Solar budget</td><td>High-power LED arrays</td><td>10–30 W per device, solar-ready</td></tr>'
+            + '<tr><td>Cost</td><td>Higher &amp; uncertain</td><td>Lower &amp; predictable</td></tr></table></div>';
+        }
+      },
+      {
+        id: "gorewada", t: "Gorewada International Zoo", w: "FDCM Gorewada Zoo, Nagpur", st: "DPR Submitted", img: "gor", chips: ["4-Mo Study", "GIS + DEM", "DPR Delivered"],
+        h: [["4 Months", "Field & GIS process"], ["145 ha", "Indian Safari"], ["90 ha", "African Safari"], ["65 ha", "Night Safari"]],
+        b: function() {
+          return asIsFrame("gor", "Gorewada International Zoo Master Plan (145 ha Indian, 90 ha African, 65 ha Night Safari)", "Gorewada International Zoo Master Plan")
+            + '<div class="rules-5" style="margin-top:20px;">'
+            + '<div class="rule-tile"><span class="mono num">01</span><strong>Field Surveys</strong><span>On-ground terrain audit</span></div>'
+            + '<div class="rule-tile"><span class="mono num">02</span><strong>GIS Mapping</strong><span>Spatial zone planning</span></div>'
+            + '<div class="rule-tile"><span class="mono num">03</span><strong>Elevation DEM</strong><span>Contour &amp; LoS modeling</span></div>'
+            + '<div class="rule-tile"><span class="mono num">04</span><strong>RF Coverage</strong><span>Tower &amp; relay placement</span></div>'
+            + '<div class="rule-tile"><span class="mono num">05</span><strong>DPR Delivered</strong><span>Submitted to FDCM</span></div>'
+            + '</div>';
+        }
+      }
+    ];
+
+    function getProj(id) { return PROJECTS.filter(function(p){ return p.id === id; })[0]; }
+    function getSvc(id) { return SERVICES.filter(function(s){ return s.id === id; })[0]; }
+
+    function renderProjCard(p) {
+      var media = IM[p.img]
+        ? '<img class="p-bg" src="' + IM[p.img] + '" alt="' + p.t + '" loading="lazy" decoding="async" onerror="smartErr(this, \'<div class=p-bg style=background:linear-gradient(135deg,#08203e,#087a84)></div>\')">'
+        : '<div class="p-bg" style="background:linear-gradient(135deg,#08203e 0%,#087a84 100%)"></div>';
+      return '<a class="p-card" href="#project-' + p.id + '">'
+        + media
+        + '<span class="p-top' + (p.st.indexOf("Proposed") === 0 ? " prop" : "") + '">' + p.st + '</span>'
+        + '<h3>' + p.t + '</h3>'
+        + '<div class="p-stats">' + p.chips.map(function(c){ return '<span>' + c + '</span>'; }).join('') + '</div>'
+        + '</a>';
+    }
+
+    function renderEvidenceGallery(p) {
+      if (!p.gallery || !p.gallery.length) return '';
+      return '<section class="evidence-section" aria-labelledby="evidence-title">'
+        + '<div class="evidence-head"><span class="sec-eye mono">Project evidence</span><h2 id="evidence-title">The field plan, frame by frame.</h2><p>Selected pages from the T.I.G.E.R. client overview, kept readable as a visual record of the proposed system.</p></div>'
+        + '<div class="evidence-grid">' + p.gallery.map(function(item, i) {
+          var featured = i === 0 || i === 3 || i === 7 ? ' featured' : '';
+          return '<figure class="evidence-card' + featured + '"><img src="' + item[0] + '" alt="' + item[2] + '" loading="lazy" decoding="async"><figcaption><span class="mono">0' + (i + 2) + '</span><span>' + item[1] + '</span></figcaption></figure>';
+        }).join('') + '</div></section>';
+    }
+
+    function renderSvcCard(s) {
+      return '<a class="s-card" href="#service-' + s.id + '">'
+        + '<div class="s-ic">' + ic(s.i) + '</div>'
+        + '<h3>' + s.t + '</h3>'
+        + '<div class="s-chips">' + s.chips.map(function(c){ return '<span>' + c + '</span>'; }).join('') + '</div>'
+        + '</a>';
+    }
+
+    function isometricSvg() {
+      return '<svg viewBox="0 0 560 390" fill="none" role="img" aria-label="Isometric diagram linking mountains, dense forest, desert, solar power, wireless hub, AI camera, and GIS">'
+        + '<path d="M280 56 520 190 280 330 40 190Z" fill="#e6f1f8" stroke="#c3d8e8" stroke-width="2"/>'
+        + '<path d="M40 190 280 330v18L40 208Z" fill="#b7cde0"/><path d="M520 190 280 330v18l240-140Z" fill="#9db8d0"/>'
+        + '<path d="M280 190 500 190 280 318 140 236Z" fill="#f3c68f"/>'
+        + '<path d="M60 190 220 100 280 190 140 236Z" fill="#a8d5b3"/>'
+        + '<path d="M175 142 280 28 385 142 280 175Z" fill="#7fa2c2"/><path d="M280 28 242 84l38-12 32 18Z" fill="#ffffff"/>'
+        + '<g fill="#2e7d4b"><circle cx="115" cy="185" r="24"/><circle cx="145" cy="168" r="22"/><circle cx="165" cy="195" r="20"/><circle cx="95" cy="202" r="18"/></g>'
+        + '<g transform="translate(215,222)">'
+        + '  <polygon points="0,30 34,12 62,28 28,46" fill="#1b5694" stroke="#e4f2ff" stroke-width="1.5"/>'
+        + '  <polygon points="38,50 72,32 100,48 66,66" fill="#1b5694" stroke="#e4f2ff" stroke-width="1.5"/>'
+        + '  <rect x="88" y="10" width="44" height="32" rx="4" fill="#d9e5f0" stroke="#091d3a" stroke-width="2"/>'
+        + '  <path d="M108 18l-5 9h7l-4 9" stroke="#eab308" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '</g>'
+        + '<g stroke="#4b3299" stroke-width="2.2" fill="none">'
+        + '  <path d="M180 145l-8 38M180 145l8 38M174 166h12"/><circle cx="180" cy="143" r="4" fill="#6b3fd9"/>'
+        + '  <path d="M378 135l-8 38M378 135l8 38M372 156h12"/><circle cx="378" cy="133" r="4" fill="#6b3fd9"/>'
+        + '  <path d="M445 190l-8 36M445 190l8 36M439 210h12"/><circle cx="445" cy="188" r="4" fill="#6b3fd9"/>'
+        + '</g>'
+        + '<path class="pulse-flow" d="M180 143Q230 162 280 176M378 133Q330 156 280 176M445 188Q360 182 280 176M145 208Q210 194 280 176M280 232V176" stroke="#6b3fd9" stroke-width="3" stroke-linecap="round"/>'
+        + '<ellipse cx="280" cy="176" rx="28" ry="16" fill="#6b3fd9" stroke="#fff" stroke-width="2.5"/>'
+        + '<path d="M270 172l20 8M270 180l20-8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>'
+        + '<g transform="translate(88,88)">'
+        + '  <rect width="58" height="44" rx="10" fill="#fff" stroke="#087a84" stroke-width="2.2"/>'
+        + '  <circle cx="29" cy="20" r="10" fill="#091d3a"/><circle cx="29" cy="20" r="4" fill="#00b8cc"/>'
+        + '  <text x="29" y="39" text-anchor="middle" font-size="8" font-weight="700" fill="#087a84">AI PTZ</text>'
+        + '</g>'
+        + '<g transform="translate(86,232)">'
+        + '  <rect width="62" height="46" rx="10" fill="#fff" stroke="#e36818" stroke-width="2.2"/>'
+        + '  <path d="M12 13h38M12 21h38M12 29h24" stroke="#e36818" stroke-width="2.5" stroke-linecap="round"/>'
+        + '  <text x="31" y="41" text-anchor="middle" font-size="8" font-weight="700" fill="#e36818">RUGGED PCB</text>'
+        + '</g>'
+        + '<g transform="translate(388,62)">'
+        + '  <rect width="98" height="58" rx="10" fill="#fff" stroke="#b92b7e" stroke-width="2.2"/>'
+        + '  <path d="M12 42Q32 14 52 28T86 18" stroke="#b92b7e" stroke-width="2.5" fill="none"/>'
+        + '  <circle cx="52" cy="28" r="10" fill="rgba(185,43,126,0.2)"/>'
+        + '  <text x="49" y="52" text-anchor="middle" font-size="8" font-weight="700" fill="#b92b7e">GIS + DPR</text>'
+        + '</g>'
+        + '</svg>';
+    }
+
+    function terrainFallbackHtml() {
+      var art = function(kind){
+        if (kind === "forest") return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#175137"/><path d="M0 120Q110 80 220 115T380 95V200H0z" fill="#236b47"/><circle cx="70" cy="145" r="46" fill="#2f8556"/><circle cx="145" cy="155" r="52" fill="#236b47"/><circle cx="320" cy="150" r="48" fill="#1f613f"/><path d="M235 160 245 62M265 160 255 62M239 112h22" stroke="#dcebf5" stroke-width="3"/><circle cx="250" cy="58" r="6" fill="#6feaf5"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Dense Forest</text><text x="20" y="54" fill="#9fe6be" font-size="12" font-weight="600">Pench T.I.G.E.R. · 741 sq. km</text></svg>';
+        if (kind === "ladakh") return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#0d3559"/><path d="M0 155 80 75 150 128 235 55 315 125 380 85V200H0z" fill="#5e8db5"/><path d="M235 55l-28 42 28-12 24 14z" fill="#fff"/><path d="M0 175Q180 148 380 170V200H0z" fill="#e6f2fa"/><path d="M250 185V78" stroke="#fff" stroke-width="7" stroke-linecap="round"/><ellipse cx="250" cy="96" rx="18" ry="26" fill="#fff" stroke="#087a84" stroke-width="3"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Cold Desert</text><text x="20" y="54" fill="#9bd8f5" font-size="12" font-weight="600">SECMOL &amp; Ladakh · Up to 4,594 m</text></svg>';
+        return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#b86018"/><circle cx="310" cy="60" r="28" fill="#ffd27a"/><path d="M0 140Q130 105 260 135T380 120V200H0z" fill="#e29d4b"/><path d="M0 175Q150 145 380 165V200H0z" fill="#cf7f2c"/><path d="M255 168v-72" stroke="#fff" stroke-width="5"/><polygon points="236,88 265,78 276,94 246,104" fill="#1b5694" stroke="#fff"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Hot Desert</text><text x="20" y="54" fill="#ffe1b0" font-size="12" font-weight="600">Thar Project OJAS · 3-Day Deploy</text></svg>';
+      };
+      return '<div class="terrain-3">'
+        + '<div class="t-panel"><div class="t-art">' + art("forest") + '</div><div class="t-chips"><span class="t-chip">8–12m Solar Towers</span><span class="t-chip">AI PTZ + Fire</span></div><div class="t-impact">2–4 hr lag <span>→ 5–10 min Target</span></div></div>'
+        + '<div class="t-panel"><div class="t-art">' + art("ladakh") + '</div><div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">3,207–4,594 m <span>→ Remote Diag</span></div></div>'
+        + '<div class="t-panel"><div class="t-art">' + art("thar") + '</div><div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">7 yrs offline <span>→ 3-Day Online</span></div></div>'
+        + '</div>';
+    }
+
+    var ROUTES = {
+      home: function() {
+        return '<section class="hero"><div class="w">'
+          + '<div class="hero-top">'
+          + '  <div class="badge mono"><i></i> LEH, LADAKH · CUSTOM ELECTRONICS &amp; CONNECTED SYSTEMS</div>'
+          + '  <h1>Connectivity where <em>roads &amp; power grids</em> end.</h1>'
+          + '  <p>Custom hardware, off-grid solar, AI surveillance, and long-range wireless across extreme Indian terrains.</p>'
+          + '</div>'
+          + '<div class="pill-row" id="heroFilters">'
+          + '  <button class="pill active" data-hl="all">All Systems</button>'
+          + '  <button class="pill" data-hl="iot">Industrial IoT &amp; AI</button>'
+          + '  <button class="pill" data-hl="hw">Hardware R&amp;D</button>'
+          + '  <button class="pill" data-hl="gis">GIS &amp; DPR</button>'
+          + '  <button class="pill" data-hl="rf">Remote Wireless</button>'
+          + '  <button class="pill" data-hl="solar">Off-Grid Solar</button>'
+          + '</div>'
+          + '<div class="iso-stage"><div class="iso-grid">'
+          + '  <div class="iso-col">'
+          + '    <div class="callout lit" data-node="iot"><span class="c-tag" style="background:var(--teal)">Industrial IoT &amp; Automation</span><h4>AI Incident Detection</h4><p>PTZ cameras &amp; sensors cut response lag to 5–10 min.</p></div>'
+          + '    <div class="callout lit" data-node="hw"><span class="c-tag" style="background:var(--orange)">Hardware &amp; Product R&amp;D</span><h4>Rugged Custom Electronics</h4><p>Built for snow, ice load, dust &amp; desert heat.</p></div>'
+          + '  </div>'
+          + '  <div class="iso-svg-box">' + isometricSvg() + '</div>'
+          + '  <div class="iso-col">'
+          + '    <div class="callout lit" data-node="gis"><span class="c-tag" style="background:var(--pink)">Tech &amp; IPR Consulting</span><h4>GIS LoS &amp; Detailed DPRs</h4><p>Elevation modeling, RF propagation &amp; patent strategy.</p></div>'
+          + '    <div class="callout lit" data-node="rf"><span class="c-tag" style="background:var(--purple)">Remote Connectivity</span><h4>PtP &amp; PtMP Backhaul</h4><p>High-capacity links across dense forests &amp; deserts.</p></div>'
+          + '    <div class="callout lit" data-node="solar"><span class="c-tag" style="background:#b98900">Off-Grid Solar Power</span><h4>Worst-Month Sizing</h4><p>Continuous 24×7 field operation with zero grid.</p></div>'
+          + '  </div>'
+          + '</div></div>'
+          + '<div class="signal-bar" aria-label="Novatey deployment profile">'
+          + '  <span class="signal-kicker mono">FIELD SYSTEM / DEPLOYMENT PROFILE</span>'
+          + '  <span class="signal-item"><i class="signal-dot"></i> 6.9 km max cluster link</span>'
+          + '  <span class="signal-item"><i class="signal-dot"></i> 10–30 W solar nodes</span>'
+          + '  <span class="signal-item"><i class="signal-dot"></i> 5–10 min response target</span>'
+          + '</div>'
+          + '</div></section>'
+
+          /* Infographic: Bridging the Connectivity Gap Across Extreme Terrains */
+          + '<section class="sec"><div class="w">'
+          + '<div class="sec-head center"><span class="sec-eye mono">Visual Field Architecture</span><h2>Bridging the connectivity gap across extreme terrains.</h2></div>'
+          + asIsFrame("extreme_terrains", "Dense Forest (Pench T.I.G.E.R.) · Cold Desert (Ladakh) · Hot Desert (Thar Project OJAS)", "Bridging the Connectivity Gap Across Extreme Terrains Infographic", terrainFallbackHtml())
+          + '</div></section>'
+
+          + '<section class="sec soft"><div class="w">'
+          + '<div class="sec-head"><span class="sec-eye mono">Core service portfolio</span><h2>One field brief. Several connected disciplines.</h2><p>Hardware, wireless, sensing, solar, and technical planning working as one deployment system.</p></div>'
+          + asIsFrame("core_service_portfolio", "Novatey Labs core service portfolio and technical capabilities", "Novatey Labs core service portfolio visual")
+          + '</div></section>'
+
+          /* As-Is Field Showcase 1: T.I.G.E.R. Pench (PDF Cover + Surveyed RF Maps) */
+          + '<section class="sec soft"><div class="w">'
+          + '<div class="sec-head"><span class="sec-eye mono">T.I.G.E.R. · Pench Tiger Reserve (DPR)</span><h2>Surveyed RF coverage &amp; 3D line-of-sight network planning.</h2></div>'
+          + '<div class="pench-pair">'
+          +   asIsFrame("pench_heatmap", "Modelled RF Signal Strength (-26 to -67 dBm) across surveyed Pench sites", "Pench RF signal coverage heatmap from DPR")
+          +   asIsFrame("pench_los", "Elevation Profile &amp; Radial Link Modeling (429–859 Mbps · 6.9 km max cluster link)", "Pench 3D line-of-sight radial link model from DPR")
+          + '</div>'
+          + '<div class="dark-hero" style="margin-top:8px;">'
+          + '  <div><span class="sec-eye mono" style="color:#6feaf5;">741 sq. km · Forest Dept Control Room</span><h2>AI Early Warning &amp; Incident Response</h2><p>400–500 solar AI PTZ cameras, thermal fire sensors &amp; 20–25 repeaters cutting response lag from 2–4 hrs to 5–10 min.</p>'
+          + '  <div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="#project-tiger" class="btn btn-light">Open Full T.I.G.E.R. Proposal →</a><a href="#book-call" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.28);">Book Calls with Us</a></div></div>'
+          + '  <div class="d-kpis"><div class="d-kpi"><b>741 sq. km</b><span>Proposed coverage</span></div><div class="d-kpi"><b>400–500</b><span>AI field cameras</span></div><div class="d-kpi"><b>6.9 km</b><span>Max cluster link</span></div><div class="d-kpi"><b>₹93.83 L</b><span>Phase 1 incl. GST</span></div></div>'
+          + '</div>'
+          + '</div></section>'
+
+          /* As-Is Field Showcase 2: SECMOL, Ice Stupa & Ladakh Ridges */
+          + '<section class="sec"><div class="w">'
+          + '<div class="sec-head"><span class="sec-eye mono">SECMOL &amp; Ladakh · Field Deployments</span><h2>Snow-rated dishes, Ice Stupa &amp; 3D ridge surveys.</h2></div>'
+          + '<div class="grid-3" style="align-items:start;">'
+          +   asIsFrame("ladakh_dish_1", "Dual directional mountain-top repeaters", "Dual directional dish antennas on snow ridge")
+          +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site in heavy snowfall", "Single directional dish in snowfall")
+          +   asIsFrame("ladakh_stupa", "Ice Stupa site in Ladakh", "Ladakh Ice Stupa snow formation")
+          + '</div>'
+          + '<div class="grid-2" style="align-items:start;">'
+          +   asIsFrame("secmol_map", "Jio (3,314 m) -> SECMOL (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL & Rumchung")
+          +   asIsFrame("tarchit_map", "Liktsey Jio (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey & Tarchit")
+          + '</div>'
+          + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">View Full SECMOL Project →</a></div>'
+          + '</div></section>'
+
+          /* As-Is Field Showcase 3: Project OJAS */
+          + '<section class="sec soft"><div class="w">'
+          + '<div class="sec-head"><span class="sec-eye mono">Project OJAS · Thar Desert</span><h2>From architectural pinboard to 24×7 campus connectivity in 3 days.</h2></div>'
+          + '<div class="ojas-pair">'
+          +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer (7 yrs offline -> online in 3 days)", "Aerial photo of Rajkumari Ratnavati Girls School in the Thar desert")
+          +   asIsFrame("ojas_board", "Project OJAS Planning Board (25th Dec, 25) — AP layout, water tower & RF logs", "Project OJAS corkboard with site plan, water tower relay, and RF readings")
+          + '</div>'
+          + '<div style="margin-top:6px;"><a href="#project-ojas" class="btn btn-outline">Compare Directional RF vs LiFi →</a></div>'
+          + '</div></section>'
+
+          /* All 4 Projects Overview */
+          + '<section class="sec"><div class="w">'
+          + '<div class="sec-head"><span class="sec-eye mono">Projects &amp; Proposals</span><h2>Explore all deployments.</h2></div>'
+          + '<div class="grid-2">' + PROJECTS.map(renderProjCard).join('') + '</div>'
+          + '</div></section>'
+
+          /* Visual 8-Service Portfolio Grid */
+          + '<section class="sec soft"><div class="w">'
+          + '<div class="sec-head"><span class="sec-eye mono">Services</span><h2>Hardware, connectivity, solar, and school labs.</h2></div>'
+          + '<div class="grid-4">' + SERVICES.map(renderSvcCard).join('') + '</div>'
+          + '</div></section>';
+      },
+
+      services: function() {
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="#home">Home</a> / Services</div><h1>Service Portfolio</h1><p>Custom electronics, remote wireless, solar power, and turnkey school innovation labs.</p></div></section>'
+          + '<section class="sec"><div class="w"><div class="grid-4">' + SERVICES.map(renderSvcCard).join('') + '</div></div></section>';
+      },
+
+      service: function(id) {
+        var s = getSvc(id);
+        if (!s) return ROUTES.services();
+        var labs = '';
+        if (s.x === 'labs') {
+          labs = '<h2 style="font-size:1.4rem;margin:28px 0 8px;">Turnkey School Lab Packages (Grades 1–12)</h2>'
+            + '<div class="labs-4">'
+            + [['Basic', '₹2L+', 'Electronics &amp; robotics'], ['Standard', '₹4L+', 'Electronics, IoT &amp; robotics'], ['Intermediate', '₹9L+', 'IoT, AI, robotics &amp; drones'], ['Advanced', '₹16L+', 'Adds astronomy &amp; studio']].map(function(l, i){
+                return '<div class="lab-box' + (i === 3 ? ' feat' : '') + '"><strong>' + l[0] + '</strong><div class="pr">' + l[1] + '</div><span style="font-size:0.84rem;color:var(--ink-soft);">' + l[2] + '</span></div>';
+              }).join('')
+            + '</div><p style="font-size:0.8rem;color:var(--ink-muted);">Drone lab from ~₹3.5 L, astronomy ₹3.5–4 L, studio ~₹2.5 L included in Advanced.</p>';
+        }
+        var rel = s.r.length ? '<h2 style="font-size:1.4rem;margin:32px 0 14px;">Related Projects</h2><div class="grid-2">' + s.r.map(function(pid){ return renderProjCard(getProj(pid)); }).join('') + '</div>' : '';
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="#home">Home</a> / <a href="#services">Services</a> / ' + s.t + '</div><h1>' + s.t + '</h1><div class="s-chips" style="margin-top:10px;">' + s.chips.map(function(c){ return '<span>' + c + '</span>'; }).join('') + '</div></div></section>'
+          + '<section class="sec"><div class="w"><div class="rules-5">' + s.d.map(function(x, i){ return '<div class="rule-tile"><span class="mono num">0' + (i+1) + '</span><strong>' + x + '</strong></div>'; }).join('') + '</div>' + labs + rel + '</div></section>';
+      },
+
+      projects: function() {
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="#home">Home</a> / Projects</div><h1>Field Projects &amp; DPRs</h1><p>Visual case studies across Pench Tiger Reserve, SECMOL &amp; Ladakh, the Thar Desert, and Gorewada Zoo.</p></div></section>'
+          + '<section class="sec"><div class="w"><div class="grid-2">' + PROJECTS.map(renderProjCard).join('') + '</div></div></section>';
+      },
+
+      project: function(id) {
+        var p = getProj(id);
+        if (!p) return ROUTES.projects();
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="#home">Home</a> / <a href="#projects">Projects</a> / ' + p.t + '</div><h1>' + p.t + '</h1><p>' + p.w + ' · <strong>' + p.st + '</strong></p></div></section>'
+          + '<section class="sec"><div class="w"><div class="kpi-4">' + p.h.map(function(k){ return '<div class="kpi"><b>' + k[0] + '</b><span>' + k[1] + '</span></div>'; }).join('') + '</div>' + p.b() + '</div></section>' + renderEvidenceGallery(p);
+      },
+
+      "book-call": function() {
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="#home">Home</a> / Contact</div><h1>Contact Novatey Labs</h1><p>Discuss a remote site, solar setup, wildlife surveillance DPR, or school innovation lab.</p></div></section>'
+          + '<section class="sec"><div class="w"><div class="book-grid">'
+          + '<div style="display:flex;flex-direction:column;gap:12px;">'
+          + '  <div class="quick-card"><small class="mono">Direct Call</small><strong><a href="tel:+917720922973">+91 77209-22973</a> <button class="copy-btn mono" data-copy="+91 77209-22973">Copy</button></strong><strong style="margin-top:6px;"><a href="tel:+919754554944">+91 97545-54944</a> <button class="copy-btn mono" data-copy="+91 97545-54944">Copy</button></strong></div>'
+          + '  <div class="quick-card"><small class="mono">Email</small><strong><a href="mailto:' + EMAIL + '">' + EMAIL + '</a> <button class="copy-btn mono" data-copy="' + EMAIL + '">Copy</button></strong></div>'
+          + '  <div class="quick-card"><small class="mono">Engineering Base</small><strong>Novatey Labs Private Limited</strong><span style="font-size:0.88rem;color:var(--ink-soft);">Phyang Village, Leh, Ladakh – 194101</span></div>'
+          + '  <div class="quick-card"><small class="mono">Company ID</small><strong class="mono">CIN: U61202JK2025PTC017248</strong></div>'
+          + '</div>'
+          + '<form class="book-form" id="bookForm">'
+          + '  <h3 style="font-size:1.28rem;color:var(--navy-950);margin-bottom:10px;">Select Call Focus</h3>'
+          + '  <div class="topic-pills" id="topicPills">'
+          + '    <button type="button" class="t-pick active">Remote Connectivity</button>'
+          + '    <button type="button" class="t-pick">AI / CCTV</button>'
+          + '    <button type="button" class="t-pick">Off-Grid Solar</button>'
+          + '    <button type="button" class="t-pick">Custom Hardware</button>'
+          + '    <button type="button" class="t-pick">School Lab</button>'
+          + '    <button type="button" class="t-pick">DPR / GIS</button>'
+          + '  </div>'
+          + '  <div class="grid-2" style="gap:12px;">'
+          + '    <div class="fg"><label for="bn">Your Name</label><input id="bn" required placeholder="Full name"></div>'
+          + '    <div class="fg"><label for="bp">Phone / WhatsApp</label><input id="bp" required placeholder="+91 ..."></div>'
+          + '  </div>'
+          + '  <div class="grid-2" style="gap:12px;">'
+          + '    <div class="fg"><label for="bd">Preferred Date</label><input id="bd" type="date" required></div>'
+          + '    <div class="fg"><label for="bt">Time Slot (IST)</label><select id="bt"><option>10:00 AM – 11:30 AM</option><option>12:00 PM – 02:00 PM</option><option>03:00 PM – 05:30 PM</option></select></div>'
+          + '  </div>'
+          + '  <div class="fg"><label for="bl">Site Location &amp; Brief</label><textarea id="bl" rows="3" placeholder="District/terrain, distance, power availability..."></textarea></div>'
+          + '  <button type="submit" class="btn btn-primary" style="width:100%;">Confirm &amp; Schedule Call →</button>'
+          + '</form>'
+          + '</div></div></section>';
+      },
+
+      about: function() {
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="index.html">Home</a> / About us</div><h1>About Novatey Labs</h1><p>Engineering and technology for connected systems that have to work beyond easy access.</p></div></section>'
+          + '<section class="sec"><div class="w"><div class="about-grid">'
+          + '<article class="founder-card"><img src="assets/venkat-reddy.jpg" alt="Venkat Reddy, Founder and Director of Novatey Labs" loading="eager" decoding="async"><div class="founder-card-body"><span class="mono">FOUNDER &amp; DIRECTOR · NOVATEY LABS PVT. LTD.</span><h2>Venkat Reddy</h2><p>Leh, Ladakh · Electronics, wireless systems, and field engineering</p><a href="https://www.linkedin.com/in/malledi-venkat/" target="_blank" rel="noopener">View LinkedIn profile ↗</a></div></article>'
+          + '<div class="about-copy"><span class="sec-eye mono">Founder profile</span><h2>Building connected systems for real conditions.</h2><p>Venkat Reddy is the Founder and Director of Novatey Labs Pvt. Ltd., an engineering and technology company based in Leh, Ladakh. He leads work across custom electronics, remote connectivity, off-grid power, sensing, surveillance, and field-ready software.</p><p>His approach joins research with practical deployment: understand the terrain, design around the power and access constraints, and build systems that can be maintained by the people who use them.</p><p>Before founding Novatey Labs, Venkat worked in research roles at the Himalayan Institute of Alternatives, Ladakh, contributing to high-altitude engineering work including the Ice Stupa initiative. His academic background is in Electronics and Telecommunication Engineering from S.B. Jain Institute of Technology, Management &amp; Research, Nagpur.</p><div class="about-points"><div class="about-point"><strong>Field engineering</strong><span>Wireless links, rugged electronics, solar-powered nodes, and remote monitoring.</span></div><div class="about-point"><strong>Applied invention</strong><span>Creator and co-inventor on connected access and smart safety systems.</span></div><div class="about-point"><strong>Research to deployment</strong><span>Turning prototypes and site studies into systems that work outside the lab.</span></div><div class="about-point"><strong>Public patent work</strong><span>I-KEY: Unified Smart Access System for Vehicles and Homes · Patent 573712; Smart Helmet Safety System · Patent 593489.</span></div></div></div>'
+          + '</div></div></section>'
+          + '<section class="sec soft"><div class="w"><div class="sec-head"><span class="sec-eye mono">Novatey Labs in practice</span><h2>Work shaped by terrain, power, and people.</h2><p>From Ladakh mountain sites to forest reserves and desert campuses, the team builds the connective layer that lets critical work continue.</p></div><div class="about-facts"><div class="about-fact"><b>2025</b><span>Novatey Labs founded</span></div><div class="about-fact"><b>Leh, Ladakh</b><span>Engineering base</span></div><div class="about-fact"><b>India + beyond</b><span>Remote systems and field projects</span></div></div></div></section>';
+      },
+
+      join: function() {
+        return '<section class="sub-hero"><div class="w"><div class="bc mono"><a href="index.html">Home</a> / Join our team</div><h1>Join our team</h1><p>Help build connectivity systems that have to work where roads, grid power, and easy access disappear.</p></div></section>'
+          + '<section class="sec"><div class="w"><div class="join-grid">'
+          + '<div><div class="sec-head"><span class="sec-eye mono">Open application</span><h2>Bring a field-ready mind.</h2><p>Novatey Labs works across rugged hardware, wireless networks, GIS, solar power, surveillance, and school technology. We value people who can move between a clean plan and real conditions on the ground.</p></div>'
+          + '<div class="join-note"><strong>What matters here</strong><span>Curiosity, practical engineering judgment, clear documentation, and respect for the communities and landscapes our systems serve.</span></div></div>'
+          + '<div class="join-card"><span class="mono">AREAS WE WELCOME</span><h2>Build the next field system.</h2><div class="role-list">'
+          + '<div><strong>Embedded &amp; hardware engineering</strong><span>Rugged electronics, sensors, enclosures, and field testing.</span></div>'
+          + '<div><strong>Wireless &amp; GIS</strong><span>RF planning, line-of-sight analysis, network design, and mapping.</span></div>'
+          + '<div><strong>Field operations &amp; project delivery</strong><span>Site coordination, documentation, training, and client communication.</span></div>'
+          + '</div><a class="btn btn-primary" href="mailto:' + EMAIL + '?subject=Join%20Novatey%20Labs">Send your profile →</a></div>'
+          + '</div></div></section>';
+      }
+    };
+
+    function renderNav() {
+      var page = document.body.getAttribute("data-page") || "home";
+      document.getElementById("navMenu").innerHTML =
+        '<a href="services.html" class="nav-link ' + (page === "services" ? "on" : "") + '">Services</a>'
+        + '<a href="projects.html" class="nav-link ' + (page === "projects" ? "on" : "") + '">Projects</a>'
+        + '<a href="contact.html" class="nav-link ' + (page === "contact" ? "on" : "") + '">Contact</a>'
+        + '<a href="join-our-team.html" class="nav-link ' + (page === "join" ? "on" : "") + '">Join our team</a>';
+    }
+
+    function showToast(msg) {
+      var t = document.getElementById("toast");
+      t.textContent = msg; t.classList.add("show");
+      setTimeout(function(){ t.classList.remove("show"); }, 2200);
+    }
+
+    function initHeroMotion() {
+      var stage = document.querySelector(".iso-stage");
+      if (!stage || stage.dataset.motionBound) return;
+      stage.dataset.motionBound = "true";
+      stage.addEventListener("pointermove", function(e) {
+        var r = stage.getBoundingClientRect();
+        var x = ((e.clientX - r.left) / r.width - 0.5).toFixed(3);
+        var y = ((e.clientY - r.top) / r.height - 0.5).toFixed(3);
+        stage.style.setProperty("--mx", x);
+        stage.style.setProperty("--my", y);
+      });
+      stage.addEventListener("pointerleave", function() {
+        stage.style.setProperty("--mx", "0");
+        stage.style.setProperty("--my", "0");
+      });
+    }
+
+    function initRevealMotion() {
+      var items = document.querySelectorAll(".sec-head, .p-card, .s-card, .dark-hero");
+      items.forEach(function(el, i) {
+        el.classList.add("reveal-target");
+        el.style.setProperty("--i", String(i % 6));
+      });
+      if (!("IntersectionObserver" in window)) return;
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("reveal-in");
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
+      items.forEach(function(el) { observer.observe(el); });
+    }
+
+    function bindEvents() {
+      initHeroMotion();
+      initRevealMotion();
+      var filters = document.getElementById("heroFilters");
+      if (filters) {
+        filters.addEventListener("click", function(e) {
+          var b = e.target.closest(".pill");
+          if (!b) return;
+          filters.querySelectorAll(".pill").forEach(function(x){ x.classList.remove("active"); });
+          b.classList.add("active");
+          var hl = b.getAttribute("data-hl");
+          document.querySelectorAll(".callout").forEach(function(c){
+            var match = hl === "all" || c.getAttribute("data-node") === hl;
+            c.classList.toggle("lit", match);
+            c.style.opacity = match ? "1" : "0.42";
+          });
+        });
+      }
+
+      document.querySelectorAll(".copy-btn").forEach(function(b){
+        b.addEventListener("click", function(){
+          var v = b.getAttribute("data-copy");
+          if (navigator.clipboard) navigator.clipboard.writeText(v);
+          showToast("Copied: " + v);
+        });
+      });
+
+      var tp = document.getElementById("topicPills");
+      if (tp) {
+        tp.addEventListener("click", function(e){
+          var b = e.target.closest(".t-pick");
+          if (!b) return;
+          tp.querySelectorAll(".t-pick").forEach(function(x){ x.classList.remove("active"); });
+          b.classList.add("active");
+        });
+      }
+
+      var bf = document.getElementById("bookForm");
+      if (bf) {
+        bf.addEventListener("submit", function(e){
+          e.preventDefault();
+          var topic = (document.querySelector(".t-pick.active") || {}).textContent || "Project Call";
+          var body = "Topic: " + topic
+            + "\nName: " + document.getElementById("bn").value
+            + "\nPhone: " + document.getElementById("bp").value
+            + "\nDate: " + document.getElementById("bd").value
+            + "\nTime (IST): " + document.getElementById("bt").value
+            + "\nSite Brief: " + document.getElementById("bl").value;
+          window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("[Call Booking] " + topic) + "&body=" + encodeURIComponent(body);
+          showToast("Opening call booking draft...");
+        });
+      }
+    }
+
+    function normalizeNavigation() {
+      document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+        var href = a.getAttribute("href");
+        if (href === "#home") a.setAttribute("href", "index.html");
+        else if (href === "#services") a.setAttribute("href", "services.html");
+        else if (href === "#projects") a.setAttribute("href", "projects.html");
+        else if (href === "#book-call") a.setAttribute("href", "contact.html");
+        else if (href.indexOf("#service-") === 0) a.setAttribute("href", "services.html" + href);
+        else if (href.indexOf("#project-") === 0) a.setAttribute("href", "projects.html" + href);
+      });
+    }
+
+    function route() {
+      var page = document.body.getAttribute("data-page") || "home";
+      var hash = (location.hash || "").slice(1);
+      var fn = ROUTES.home;
+      var arg = "";
+      if (page === "services") {
+        fn = hash.indexOf("service-") === 0 ? ROUTES.service : ROUTES.services;
+        arg = hash.indexOf("service-") === 0 ? hash.slice(8) : "";
+      } else if (page === "projects") {
+        fn = hash.indexOf("project-") === 0 ? ROUTES.project : ROUTES.projects;
+        arg = hash.indexOf("project-") === 0 ? hash.slice(8) : "";
+      } else if (page === "contact") {
+        fn = ROUTES["book-call"];
+      } else if (page === "join") {
+        fn = ROUTES.join;
+      } else if (page === "about") {
+        fn = ROUTES.about;
+      }
+      var app = document.getElementById("app");
+      app.innerHTML = fn(arg);
+      app.classList.remove("route-enter");
+      void app.offsetWidth;
+      app.classList.add("route-enter");
+      renderNav();
+      bindEvents();
+      normalizeNavigation();
+      document.getElementById("navMenu").classList.remove("open");
+      window.scrollTo(0, 0);
+    }
+
+    document.getElementById("mobBtn").addEventListener("click", function(){
+      var m = document.getElementById("navMenu");
+      var open = m.classList.toggle("open");
+      this.setAttribute("aria-expanded", String(open));
+    });
+
+    window.addEventListener("hashchange", route);
+    route();
+  </script>
+</body>
+</html>
