@@ -717,10 +717,10 @@
         }
       },
       {
-        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh (3,207–4,594 m)",
-        st: "Field Work & Survey", img: "ladakh_dish_1",
-        chips: ["3,207–4,594 m", "Ice Stupa · Mountain Top", "Rumchung & Tarchit"],
-        h: [["3,609 m", "SECMOL Mountain Top"], ["4,594 m", "Tarchit Top Relay"], ["3,448 m", "Rumchung Village"], ["3,939 m", "Tarchit Village"]],
+        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh",
+        st: "Field analysis · Directional RF", img: "ladakh_dish_1",
+        chips: ["High-altitude terrain", "Directional RF", "Community fit"],
+        h: [["Site-first", "Terrain analysis"], ["Directional", "Focused backhaul"], ["Multi-phase", "Field deployment"], ["Handover", "Documented system"]],
         b: function() {
           return '<div class="grid-3" style="align-items:start;">'
             +   asIsFrame("ladakh_dish_1", "Mountain-top directional repeater antennas", "Dual directional dish antennas on mountain top repeater")
@@ -728,15 +728,8 @@
             +   asIsFrame("ladakh_stupa", "High-altitude Ice Stupa site, Ladakh", "Ladakh Ice Stupa in snow")
             + '</div>'
             + asIsFrame("secmol_ant", "Fig 4: Antenna at AAB · Fig 5: Mountain-top repeater · Fig 6: Fatehrakh IS site", "SECMOL & Ladakh antenna composite Fig 4, Fig 5, Fig 6")
-            + asIsFrame("secmol_map", "Jio Tower (3,314 m) -> SECMOL Campus (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL Campus, Mountain Top, and Rumchung Village")
-            + asIsFrame("tarchit_map", "Liktsey Jio Tower (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey Jio Tower, Tarchit Top, and Tarchit Village")
-            + '<div class="rules-5" style="margin-top:20px;">'
-            + '<div class="rule-tile"><span class="mono num">SECMOL</span><strong>Campus Site</strong><span>34°07\'52"N 77°26\'36"E · 3,207 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">PEAK 01</span><strong>SECMOL Mountain Top</strong><span>34°07\'49"N 77°25\'37"E · 3,609 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">VILLAGE 01</span><strong>Rumchung Cell Site</strong><span>34°06\'42"N 77°23\'40"E · 3,448 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">PEAK 02</span><strong>Tarchit Top Relay</strong><span>33°42\'51"N 77°56\'14"E · 4,594 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">VILLAGE 02</span><strong>Tarchit Cell Site</strong><span>33°42\'03"N 77°56\'13"E · 3,939 m</span></div>'
-            + '</div>';
+            + '<div class="story-note" style="margin-top:18px;"><span class="mono">LADAKH FIELD NOTE</span><strong>Every route begins with a site analysis.</strong><p>Terrain, line of sight, power, weather, security, and local maintenance determine the final link design. The public case study keeps exact site coordinates and internal planning details private.</p></div>'
+            + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">Read the SECMOL story →</a></div>';
         }
       },
       {
@@ -757,8 +750,8 @@
         }
       },
       {
-        id: "gorewada", t: "Gorewada International Zoo", w: "FDCM Gorewada Zoo, Nagpur", st: "DPR Submitted", img: "gor", chips: ["4-Mo Study", "GIS + DEM", "DPR Delivered"],
-        h: [["4 Months", "Field & GIS process"], ["145 ha", "Indian Safari"], ["90 ha", "African Safari"], ["65 ha", "Night Safari"]],
+        id: "gorewada", t: "Gorewada International Zoo", w: "Project SIMHA · Nagpur", st: "Phase 1 · Network DPR", img: "", chips: ["Forest campus", "Wireless backbone", "Future-ready"],
+        h: [["Phase 1", "Network backbone"], ["Hub + nodes", "Campus architecture"], ["RF survey", "Before procurement"], ["Future-ready", "Built to extend"]],
         b: function() {
           return asIsFrame("gor", "Gorewada International Zoo Master Plan (145 ha Indian, 90 ha African, 65 ha Night Safari)", "Gorewada International Zoo Master Plan")
             + '<div class="rules-5" style="margin-top:20px;">'
@@ -852,7 +845,7 @@
       };
       return '<div class="terrain-3">'
         + '<div class="t-panel">' + art("assets/pench/pench-01.png", "Pench Tiger Reserve project visual") + '<div class="t-chips"><span class="t-chip">8–12m Solar Towers</span><span class="t-chip">AI PTZ + Fire</span></div><div class="t-impact">2–4 hr lag <span>→ 5–10 min Target</span></div></div>'
-        + '<div class="t-panel">' + art("assets/secmol-terrain.png", "SECMOL and Ladakh high-altitude terrain visual") + '<div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">3,207–4,594 m <span>→ Remote Diag</span></div></div>'
+        + '<div class="t-panel">' + art("assets/secmol-terrain.png", "SECMOL and Ladakh high-altitude terrain visual") + '<div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">High altitude <span>→ Remote Diag</span></div></div>'
         + '<div class="t-panel">' + art("assets/ojas-school.png", "Representative Project OJAS Thar desert campus concept visual") + '<div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">Architecture first <span>→ Connected campus</span></div></div>'
         + '</div>';
     }
@@ -942,11 +935,8 @@
           +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site in heavy snowfall", "Single directional dish in snowfall")
           +   asIsFrame("ladakh_stupa", "Ice Stupa site in Ladakh", "Ladakh Ice Stupa snow formation")
           + '</div>'
-          + '<div class="grid-2" style="align-items:start;">'
-          +   asIsFrame("secmol_map", "Jio (3,314 m) -> SECMOL (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL & Rumchung")
-          +   asIsFrame("tarchit_map", "Liktsey Jio (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey & Tarchit")
-          + '</div>'
-          + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">View Full SECMOL Project →</a></div>'
+          + '<div class="story-note" style="margin-top:18px;"><span class="mono">LADAKH FIELD NOTE</span><strong>Every route begins with a site analysis.</strong><p>Terrain, line of sight, power, weather, security, and local maintenance determine the final link design. Exact site coordinates and internal planning details are intentionally omitted from the public story.</p></div>'
+          + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">Read the SECMOL story →</a></div>'
           + '</div></section>'
 
           /* As-Is Field Showcase 3: Project OJAS */

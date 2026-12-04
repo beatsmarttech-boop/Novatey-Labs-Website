@@ -698,26 +698,35 @@
         }
       },
       {
-        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh (3,207–4,594 m)",
-        st: "Field Work & Survey", img: "ladakh_dish_1",
-        chips: ["3,207–4,594 m", "Ice Stupa · Mountain Top", "Rumchung & Tarchit"],
-        h: [["3,609 m", "SECMOL Mountain Top"], ["4,594 m", "Tarchit Top Relay"], ["3,448 m", "Rumchung Village"], ["3,939 m", "Tarchit Village"]],
+        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh",
+        st: "Field analysis · Directional RF", img: "ladakh_dish_1",
+        chips: ["High-altitude terrain", "Directional RF", "Community fit"],
+        h: [["Site-first", "Terrain analysis"], ["Directional", "Focused backhaul"], ["Multi-phase", "Field deployment"], ["Handover", "Documented system"]],
         b: function() {
-          return '<div class="grid-3" style="align-items:start;">'
-            +   asIsFrame("ladakh_dish_1", "Mountain-top directional repeater antennas", "Dual directional dish antennas on mountain top repeater")
-            +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site operating in snowfall", "Single directional antenna operating in Ladakh snowstorm")
-            +   asIsFrame("ladakh_stupa", "High-altitude Ice Stupa site, Ladakh", "Ladakh Ice Stupa in snow")
+          return '<div class="project-blog"><article class="story-main">'
+            + '<div class="grid-3" style="align-items:start;">'
+            +   asIsFrame("ladakh_dish_1", "Directional repeater antennas on a mountain route", "Dual directional dish antennas on a Ladakh mountain repeater")
+            +   asIsFrame("ladakh_dish_2", "A link designed to keep working through snowfall", "Directional antenna operating in Ladakh snowfall")
             + '</div>'
-            + asIsFrame("secmol_ant", "Fig 4: Antenna at AAB · Fig 5: Mountain-top repeater · Fig 6: Fatehrakh IS site", "SECMOL & Ladakh antenna composite Fig 4, Fig 5, Fig 6")
-            + asIsFrame("secmol_map", "Jio Tower (3,314 m) -> SECMOL Campus (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL Campus, Mountain Top, and Rumchung Village")
-            + asIsFrame("tarchit_map", "Liktsey Jio Tower (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey Jio Tower, Tarchit Top, and Tarchit Village")
-            + '<div class="rules-5" style="margin-top:20px;">'
-            + '<div class="rule-tile"><span class="mono num">SECMOL</span><strong>Campus Site</strong><span>34°07\'52"N 77°26\'36"E · 3,207 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">PEAK 01</span><strong>SECMOL Mountain Top</strong><span>34°07\'49"N 77°25\'37"E · 3,609 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">VILLAGE 01</span><strong>Rumchung Cell Site</strong><span>34°06\'42"N 77°23\'40"E · 3,448 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">PEAK 02</span><strong>Tarchit Top Relay</strong><span>33°42\'51"N 77°56\'14"E · 4,594 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">VILLAGE 02</span><strong>Tarchit Cell Site</strong><span>33°42\'03"N 77°56\'13"E · 3,939 m</span></div>'
-            + '</div>';
+            + '<p class="story-lead">In Ladakh, the last mile begins with the first line of sight.</p>'
+            + '<p>SECMOL and the surrounding village sites sit in a landscape where distance, altitude, weather, and sparse settlement patterns all shape the network. The story is not simply about bringing internet to a remote place. It is about choosing a communication method that can be surveyed, aligned, powered, maintained, and expanded by a field team working in a demanding environment.</p>'
+            + '<h2>The problem: connect communities across difficult terrain</h2>'
+            + '<p>The brief was to create dependable remote communication for a high-altitude campus and village network, including routes that sit close to a sensitive border landscape. The system needed to bridge separated sites without relying on dense local infrastructure or a large civil footprint.</p>'
+            + '<div class="story-grid"><div class="story-card"><span class="mono">01 / TERRAIN</span><h3>Read the landscape first</h3><p>Ridges, snow, dust, distance, and line-of-sight decide where a link can live and how it should be protected.</p></div><div class="story-card"><span class="mono">02 / BACKHAUL</span><h3>Carry traffic between sites</h3><p>A focused directional wireless bridge creates a practical path between remote nodes and a connected hub.</p></div><div class="story-card"><span class="mono">03 / LOCAL FIT</span><h3>Design for sparse settlements</h3><p>Equipment should be serviceable, energy-aware, and realistic for villages, camps, schools, and small local facilities.</p></div><div class="story-card"><span class="mono">04 / FIELD LIFE</span><h3>Stay aligned with the weather</h3><p>Mounting, enclosure, power, testing, and documentation matter as much as the radio itself.</p></div></div>'
+            + '<h2>Why directional RF became the primary approach</h2>'
+            + '<p>LiFi remains interesting for indoor or last-meter use: it can offer very high local throughput and a physically contained signal. In open desert and mountain terrain, however, dust, glare, sunlight, optical alignment, and cleaning make it a poor primary backhaul. Directional RF is better suited to the long, focused links this landscape demands, with mature installation practices and a path to solar-powered remote nodes.</p>'
+            + '<div style="overflow-x:auto;"><table class="cmp-table"><tr><th>Decision lens</th><th>LiFi / visible light</th><th>Directional RF</th></tr>'
+            + '<tr><td>Best role</td><td>Indoor or last-meter access</td><td>Primary remote backhaul</td></tr>'
+            + '<tr><td>Outdoor conditions</td><td>Needs a clear optical path; dust, glare, and daylight can degrade the link</td><td>Focused RF line of sight is more tolerant of arid conditions</td></tr>'
+            + '<tr><td>Security</td><td>Signal stays within the light beam</td><td>Narrow beam plus standard encryption and network controls</td></tr>'
+            + '<tr><td>Local fit</td><td>More difficult to scale across open, sparse terrain</td><td>Proven bridge pattern for villages, camps, and remote facilities</td></tr>'
+            + '<tr><td>Maintenance</td><td>Optical cleaning and recalibration can be frequent outdoors</td><td>Periodic alignment, weatherproofing, and connector checks</td></tr></table></div>'
+            + '<h2>The approach: four field phases</h2>'
+            + '<div class="story-steps"><div class="story-step"><b>01</b><div><h3>Site analysis</h3><p>Understand the geography, obstruction risk, link path, power availability, and the way each community will actually use the connection.</p></div></div><div class="story-step"><b>02</b><div><h3>Deployment</h3><p>Install directional antennas, access points, routers, mounting hardware, and protective enclosures with a light civil footprint.</p></div></div><div class="story-step"><b>03</b><div><h3>Testing</h3><p>Check throughput, latency, link stability, alignment, security controls, power behavior, and performance under real site conditions.</p></div></div><div class="story-step"><b>04</b><div><h3>Handover</h3><p>Leave behind a documented, understandable system with operating notes so local teams can maintain the connection after the installation crew leaves.</p></div></div></div>'
+            + '<div class="story-note"><span class="mono">TEAM PRINCIPLE</span><strong>Make the remote system understandable to the people who live with it.</strong><p>For Ladakh, technical performance is only one part of success. The system also needs to look considered, consume manageable power, use maintainable equipment, and fit the rhythm of the local community.</p></div>'
+            + '<p>Routers and access points can be discreetly placed or camouflaged. Antennas need a clear view and will remain visible, so the installation approach treats their placement, scale, and mounting as part of the site design rather than an afterthought.</p>'
+            + '<div class="story-note quiet"><span class="mono">CLIENT PERSPECTIVE</span><strong>No formal client quotation was supplied with the field notes.</strong><p>This story reflects the documented priorities: reliable remote communication, high-altitude resilience, secure links, a practical local fit, and a clean path from site analysis to handover.</p></div>'
+            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">SECMOL / LADAKH</span><h3>Connection where the terrain makes every link a decision.</h3><p>A field-led approach to remote communication across mountain routes, sparse settlements, snow, dust, and demanding access conditions.</p><div class="story-tags"><span>Directional RF</span><span>LOS analysis</span><span>Snow resilience</span><span>Handover</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>The design reasoning and deployment approach. Exact coordinates, costing, and internal planning details are intentionally omitted.</p></div></aside></div>';
         }
       },
       {
@@ -727,8 +736,6 @@
           return '<div class="project-blog"><article class="story-main">'
             + '<div class="ojas-gallery">'
             +   asIsFrame("ojas_school", "Rajkumari Ratnavati Girls School, Kanoi, Jaisalmer", "RRGS campus in the Thar desert")
-            +   asIsFrame("ojas_board", "Project OJAS planning board", "Project OJAS engineering planning board")
-            +   asIsFrame("ojas_terrain", "Project OJAS site context", "Thar desert site context for Project OJAS")
             + '</div>'
             + '<p class="story-lead">A connectivity plan for a desert campus that treats architecture, power continuity, and maintainability as part of the engineering brief.</p>'
             + '<p>Project OJAS began with a simple question: how do you create dependable internet and campus visibility without turning a distinctive school building into a construction site? The answer was a field-led approach that connected the available telecom infrastructure to the campus while keeping the building fabric and daily operations in view.</p>'
@@ -741,20 +748,14 @@
             + '<h2>What the plan makes possible</h2>'
             + '<p>The result is a practical path toward continuous campus connectivity, easier troubleshooting, and future expansion without rebuilding the school environment around the network. The approach can be reused wherever a sensitive campus needs modern connectivity while preserving its identity.</p>'
             + '<div class="story-note quiet"><span class="mono">CLIENT PERSPECTIVE</span><strong>The supplied plan contains no direct client quotation.</strong><p>It does document the priorities the solution was designed around: uninterrupted access, minimal intervention, preserved architecture, and a clear handover between external service and internal campus infrastructure.</p></div>'
-            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">PROJECT OJAS / THAR</span><h3>Connectivity that disappears into the campus.</h3><p>A field-tested approach combining directional wireless, redundancy, power continuity, and discreet internal distribution.</p><div class="story-tags"><span>Directional RF</span><span>Dual path</span><span>Power backup</span><span>CAT6</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Engineering approach and design intent. Commercial and site-specific details are intentionally omitted.</p></div></aside></div>'
-            + '<section style="margin-top:28px;"><h2 style="font-size:1.35rem;margin-bottom:12px;">The field evidence</h2>'
-            + '<div class="ojas-gallery">'
-            +   asIsFrame("ojas_board", "Planning evidence: access points, pathways, and site decisions", "Project OJAS planning evidence")
-            +   asIsFrame("ojas_terrain", "Field context used to shape the installation plan", "Project OJAS field context")
-            + '</div></section>';
+            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">PROJECT OJAS / THAR</span><h3>Connectivity that disappears into the campus.</h3><p>A field-tested approach combining directional wireless, redundancy, power continuity, and discreet internal distribution.</p><div class="story-tags"><span>Directional RF</span><span>Dual path</span><span>Power backup</span><span>CAT6</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Engineering approach and design intent. Commercial and site-specific details are intentionally omitted.</p></div></aside></div>';
         }
       },
       {
-        id: "gorewada", t: "Gorewada International Zoo", w: "Project SIMHA · Nagpur", st: "Phase 1 · Network DPR", img: "gor", chips: ["Forest campus", "Wireless backbone", "Future-ready"],
+        id: "gorewada", t: "Gorewada International Zoo", w: "Project SIMHA · Nagpur", st: "Phase 1 · Network DPR", img: "", chips: ["Forest campus", "Wireless backbone", "Future-ready"],
         h: [["Phase 1", "Network backbone"], ["Hub + nodes", "Campus architecture"], ["RF survey", "Before procurement"], ["Future-ready", "Built to extend"]],
         b: function() {
           return '<div class="project-blog"><article class="story-main">'
-            + asIsFrame("gor", "Gorewada International Zoo master plan and operating zones", "Gorewada International Zoo master plan")
             + '<p class="story-lead">Building the digital backbone before adding more digital services: a phased connectivity approach for a large, public-facing wildlife campus.</p>'
             + '<p>Gorewada Zoo combines administration, visitor movement, ticketing, and wildlife operations across a dispersed campus. Project SIMHA starts with the connective layer that lets those functions work together reliably, then leaves room for future surveillance, visitor Wi-Fi, and IoT services.</p>'
             + '<h2>The brief: connect the places that keep the campus moving</h2>'
@@ -766,10 +767,7 @@
             + '<h2>Designing for a living campus</h2>'
             + '<p>A wildlife institution has different constraints from an office park. Installation windows, monsoon conditions, foliage, power stability, and movement protocols all affect the final design. The approach keeps those realities in the engineering loop rather than treating them as exceptions after procurement.</p>'
             + '<div class="story-note quiet"><span class="mono">CLIENT PERSPECTIVE</span><strong>The supplied DPR contains no direct client quotation.</strong><p>It does document the administration’s priority: a reliable, scalable connectivity layer that improves current visitor and office operations while enabling future monitoring systems.</p></div>'
-            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">PROJECT SIMHA / GOREWADA</span><h3>Infrastructure for a more connected wildlife institution.</h3><p>A phased wireless backbone that joins office operations, entry services, ticketing, and future digital systems.</p><div class="story-tags"><span>PtP / PtMP</span><span>VLANs</span><span>RF survey</span><span>Weather ready</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Architecture, engineering approach, and operational intent. Commercial and client-confidential details are intentionally omitted.</p></div></aside></div>'
-            + '<section style="margin-top:28px;"><h2 style="font-size:1.35rem;margin-bottom:12px;">The project context</h2>'
-            + asIsFrame("gor", "A spatial view of Gorewada Zoo and its operating landscape", "Gorewada Zoo site context")
-            + '</section>';
+            + '</article><aside class="story-aside"><div class="story-aside-card"><span class="mono">PROJECT SIMHA / GOREWADA</span><h3>Infrastructure for a more connected wildlife institution.</h3><p>A phased wireless backbone that joins office operations, entry services, ticketing, and future digital systems.</p><div class="story-tags"><span>PtP / PtMP</span><span>VLANs</span><span>RF survey</span><span>Weather ready</span></div></div><div class="story-aside-card light"><span class="mono">PUBLIC CASE STUDY</span><h3>What this story focuses on</h3><p>Architecture, engineering approach, and operational intent. Commercial and client-confidential details are intentionally omitted.</p></div></aside></div>';
         }
       }
     ];
@@ -790,13 +788,7 @@
     }
 
     function renderEvidenceGallery(p) {
-      if (!p.gallery || !p.gallery.length) return '';
-      return '<section class="evidence-section" aria-labelledby="evidence-title">'
-        + '<div class="evidence-head"><span class="sec-eye mono">Project evidence</span><h2 id="evidence-title">The field plan, frame by frame.</h2><p>Selected pages from the T.I.G.E.R. client overview, kept readable as a visual record of the proposed system.</p></div>'
-        + '<div class="evidence-grid">' + p.gallery.map(function(item, i) {
-          var featured = i === 0 || i === 3 || i === 7 ? ' featured' : '';
-          return '<figure class="evidence-card' + featured + '"><img src="' + item[0] + '" alt="' + item[2] + '" loading="lazy" decoding="async"><figcaption><span class="mono">0' + (i + 2) + '</span><span>' + item[1] + '</span></figcaption></figure>';
-        }).join('') + '</div></section>';
+      return '';
     }
 
     function renderSvcCard(s) {
@@ -851,12 +843,12 @@
     function terrainFallbackHtml() {
       var art = function(kind){
         if (kind === "forest") return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#175137"/><path d="M0 120Q110 80 220 115T380 95V200H0z" fill="#236b47"/><circle cx="70" cy="145" r="46" fill="#2f8556"/><circle cx="145" cy="155" r="52" fill="#236b47"/><circle cx="320" cy="150" r="48" fill="#1f613f"/><path d="M235 160 245 62M265 160 255 62M239 112h22" stroke="#dcebf5" stroke-width="3"/><circle cx="250" cy="58" r="6" fill="#6feaf5"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Dense Forest</text><text x="20" y="54" fill="#9fe6be" font-size="12" font-weight="600">Pench T.I.G.E.R. · 741 sq. km</text></svg>';
-        if (kind === "ladakh") return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#0d3559"/><path d="M0 155 80 75 150 128 235 55 315 125 380 85V200H0z" fill="#5e8db5"/><path d="M235 55l-28 42 28-12 24 14z" fill="#fff"/><path d="M0 175Q180 148 380 170V200H0z" fill="#e6f2fa"/><path d="M250 185V78" stroke="#fff" stroke-width="7" stroke-linecap="round"/><ellipse cx="250" cy="96" rx="18" ry="26" fill="#fff" stroke="#087a84" stroke-width="3"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Cold Desert</text><text x="20" y="54" fill="#9bd8f5" font-size="12" font-weight="600">SECMOL &amp; Ladakh · Up to 4,594 m</text></svg>';
+        if (kind === "ladakh") return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#0d3559"/><path d="M0 155 80 75 150 128 235 55 315 125 380 85V200H0z" fill="#5e8db5"/><path d="M235 55l-28 42 28-12 24 14z" fill="#fff"/><path d="M0 175Q180 148 380 170V200H0z" fill="#e6f2fa"/><path d="M250 185V78" stroke="#fff" stroke-width="7" stroke-linecap="round"/><ellipse cx="250" cy="96" rx="18" ry="26" fill="#fff" stroke="#087a84" stroke-width="3"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Cold Desert</text><text x="20" y="54" fill="#9bd8f5" font-size="12" font-weight="600">SECMOL &amp; Ladakh · Directional RF</text></svg>';
         return '<svg viewBox="0 0 380 200"><rect width="380" height="200" fill="#b86018"/><circle cx="310" cy="60" r="28" fill="#ffd27a"/><path d="M0 140Q130 105 260 135T380 120V200H0z" fill="#e29d4b"/><path d="M0 175Q150 145 380 165V200H0z" fill="#cf7f2c"/><path d="M255 168v-72" stroke="#fff" stroke-width="5"/><polygon points="236,88 265,78 276,94 246,104" fill="#1b5694" stroke="#fff"/><text x="20" y="34" fill="#fff" font-size="16" font-weight="800">Hot Desert</text><text x="20" y="54" fill="#ffe1b0" font-size="12" font-weight="600">Thar Project OJAS · 3-Day Deploy</text></svg>';
       };
       return '<div class="terrain-3">'
         + '<div class="t-panel"><div class="t-art">' + art("forest") + '</div><div class="t-chips"><span class="t-chip">8–12m Solar Towers</span><span class="t-chip">AI PTZ + Fire</span></div><div class="t-impact">2–4 hr lag <span>→ 5–10 min Target</span></div></div>'
-        + '<div class="t-panel"><div class="t-art">' + art("ladakh") + '</div><div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">3,207–4,594 m <span>→ Remote Diag</span></div></div>'
+        + '<div class="t-panel"><div class="t-art">' + art("ladakh") + '</div><div class="t-chips"><span class="t-chip">Snow-Rated RF</span><span class="t-chip">Worst-Month Solar</span></div><div class="t-impact">High altitude <span>→ Remote Diag</span></div></div>'
         + '<div class="t-panel"><div class="t-art">' + art("thar") + '</div><div class="t-chips"><span class="t-chip">Zero-Footprint RF</span><span class="t-chip">24×7 CCTV</span></div><div class="t-impact">Architecture first <span>→ Connected campus</span></div></div>'
         + '</div>';
     }
@@ -930,11 +922,8 @@
           +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site in heavy snowfall", "Single directional dish in snowfall")
           +   asIsFrame("ladakh_stupa", "Ice Stupa site in Ladakh", "Ladakh Ice Stupa snow formation")
           + '</div>'
-          + '<div class="grid-2" style="align-items:start;">'
-          +   asIsFrame("secmol_map", "Jio (3,314 m) -> SECMOL (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL & Rumchung")
-          +   asIsFrame("tarchit_map", "Liktsey Jio (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey & Tarchit")
-          + '</div>'
-          + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">View Full SECMOL Project →</a></div>'
+          + '<div class="story-note" style="margin-top:18px;"><span class="mono">LADAKH FIELD NOTE</span><strong>Every route begins with a site analysis.</strong><p>Terrain, line of sight, power, weather, security, and local maintenance determine the final link design. The public case study keeps exact site coordinates and internal planning details private.</p></div>'
+          + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">Read the SECMOL story →</a></div>'
           + '</div></section>'
 
           /* As-Is Field Showcase 3: Project OJAS */
