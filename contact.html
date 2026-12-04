@@ -566,15 +566,11 @@
     var IM = {
       extreme_terrains: "assets/extreme-terrains.png", // 3-terrain infographic banner
       core_service_portfolio: "assets/core-service-portfolio.png", // Core service portfolio visual
-      ladakh_dish_1:    "assets/ladakh-dish-1.png",    // Dual dishes on snow ridge
-      ladakh_dish_2:    "assets/ladakh-dish-2.png",    // Single dish in snowstorm (Fatehrakh IS)
       ladakh_stupa:     "assets/ladakh-ice-stupa.png", // Ladakh Ice Stupa
-      secmol_ant:       "assets/secmol-antennas.png",  // Fig 4, Fig 5, Fig 6 composite
       secmol_map:       "assets/secmol-terrain.png",   // SECMOL & Rumchung Google Earth
       tarchit_map:      "assets/tarchit-terrain.png",  // Liktsey & Tarchit Google Earth
       ojas_school:      "assets/ojas-school.png",      // RRGS Thar desert school aerial
       ojas_board:       "assets/ojas-board.png",       // Project OJAS 25th Dec, 25 corkboard
-      pench_cover:      "assets/pench/pench-01.png",   // T.I.G.E.R. Page 1 forest cover
       pench_heatmap:    "assets/pench/pench-05.png",   // T.I.G.E.R. Page 5 surveyed RF coverage
       pench_los:        "assets/pench-los-model.png",  // T.I.G.E.R. Page 5 bottom 3D LoS radial model
       gor:              "assets/gorewada-plan.png"     // Gorewada master plan
@@ -625,7 +621,7 @@
     var PROJECTS = [
       {
         id: "tiger", t: "T.I.G.E.R. at Pench", w: "Pench (Indira Priyadarshini) Tiger Reserve, Maharashtra",
-        st: "Proposed · Phase 1 DPR", img: "pench_cover", chips: ["741 sq. km", "400–500 Cams", "₹93.83 L"],
+        st: "Proposed · Phase 1 DPR", img: "pench_heatmap", chips: ["741 sq. km", "400–500 Cams", "₹93.83 L"],
         gallery: [
           ["assets/pench/pench-02.png", "Landscape context: 39 villages, approximately 80,000 residents, and 741 sq. km of proposed coverage.", "Pench landscape and community context"],
           ["assets/pench/pench-03.png", "Connected system: field detection, wireless backhaul, control room, and ranger action.", "Pench connected system architecture"],
@@ -640,8 +636,7 @@
         h: [["741 sq. km", "Full target landscape"], ["400–500", "AI PTZ cameras"], ["20–25", "Repeater towers"], ["5–10 min", "Target response (vs 2–4h)"]],
         b: function() {
           var bars = [["Network, cameras & power", 26.70], ["Control room", 11.06], ["Civil works", 29.97], ["Contingency", 5.42], ["Implementation", 20.69]];
-          return asIsFrame("pench_cover", "T.I.G.E.R. Project Proposal Cover — Pench Tiger Reserve", "T.I.G.E.R. Pench Proposal Cover")
-            + '<div class="kpi-4"><div class="kpi warn"><b>2–4 hrs</b><span>Current patrol lag</span></div><div class="kpi warn"><b>5–10 min</b><span>T.I.G.E.R. target</span></div><div class="kpi"><b>-26 to -67 dBm</b><span>Modelled RF signal</span></div><div class="kpi"><b>429–859 Mbps</b><span>Modelled link capacity</span></div></div>'
+          return '<div class="kpi-4"><div class="kpi warn"><b>2–4 hrs</b><span>Current patrol lag</span></div><div class="kpi warn"><b>5–10 min</b><span>T.I.G.E.R. target</span></div><div class="kpi"><b>-26 to -67 dBm</b><span>Modelled RF signal</span></div><div class="kpi"><b>429–859 Mbps</b><span>Modelled link capacity</span></div></div>'
             + '<h2 style="font-size:1.35rem;margin-bottom:12px;">Surveyed RF Coverage &amp; Link Modeling (DPR Page 5)</h2>'
             + '<div class="pench-pair">'
             +   asIsFrame("pench_heatmap", "Modelled RF Signal Coverage Across Surveyed Pench Sites (-26 to -67 dBm)", "Pench RF signal strength heatmap")
@@ -657,16 +652,13 @@
       },
       {
         id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh (3,207–4,594 m)",
-        st: "Field Work & Survey", img: "ladakh_dish_1",
+        st: "Field Work & Survey", img: "secmol_map",
         chips: ["3,207–4,594 m", "Ice Stupa · Mountain Top", "Rumchung & Tarchit"],
         h: [["3,609 m", "SECMOL Mountain Top"], ["4,594 m", "Tarchit Top Relay"], ["3,448 m", "Rumchung Village"], ["3,939 m", "Tarchit Village"]],
         b: function() {
           return '<div class="grid-3" style="align-items:start;">'
-            +   asIsFrame("ladakh_dish_1", "Mountain-top directional repeater antennas", "Dual directional dish antennas on mountain top repeater")
-            +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site operating in snowfall", "Single directional antenna operating in Ladakh snowstorm")
             +   asIsFrame("ladakh_stupa", "High-altitude Ice Stupa site, Ladakh", "Ladakh Ice Stupa in snow")
             + '</div>'
-            + asIsFrame("secmol_ant", "Fig 4: Antenna at AAB · Fig 5: Mountain-top repeater · Fig 6: Fatehrakh IS site", "SECMOL & Ladakh antenna composite Fig 4, Fig 5, Fig 6")
             + asIsFrame("secmol_map", "Jio Tower (3,314 m) -> SECMOL Campus (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL Campus, Mountain Top, and Rumchung Village")
             + asIsFrame("tarchit_map", "Liktsey Jio Tower (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey Jio Tower, Tarchit Top, and Tarchit Village")
             + '<div class="rules-5" style="margin-top:20px;">'
@@ -862,8 +854,6 @@
           + '<section class="sec"><div class="w">'
           + '<div class="sec-head"><span class="sec-eye mono">SECMOL &amp; Ladakh · Field Deployments</span><h2>Snow-rated dishes, Ice Stupa &amp; 3D ridge surveys.</h2></div>'
           + '<div class="grid-3" style="align-items:start;">'
-          +   asIsFrame("ladakh_dish_1", "Dual directional mountain-top repeaters", "Dual directional dish antennas on snow ridge")
-          +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site in heavy snowfall", "Single directional dish in snowfall")
           +   asIsFrame("ladakh_stupa", "Ice Stupa site in Ladakh", "Ladakh Ice Stupa snow formation")
           + '</div>'
           + '<div class="grid-2" style="align-items:start;">'

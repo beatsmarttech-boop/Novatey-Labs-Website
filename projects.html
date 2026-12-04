@@ -601,16 +601,12 @@
     var IM = {
       extreme_terrains: "assets/extreme-terrains.png", // 3-terrain infographic banner
       core_service_portfolio: "assets/core-service-portfolio.png", // Core service portfolio visual
-      ladakh_dish_1:    "assets/ladakh-dishes.png",    // User-supplied mountain-top and snowfall antenna views
-      ladakh_dish_2:    "assets/secmol-antennas.png",  // User-supplied antenna composite
       ladakh_stupa:     "assets/ice-stupa.png",        // User-supplied Ladakh Ice Stupa
-      secmol_ant:       "assets/secmol-antennas.png",  // Fig 4, Fig 5, Fig 6 composite
       secmol_map:       "assets/secmol-terrain.png",   // SECMOL & Rumchung Google Earth
       tarchit_map:      "assets/tarchit-terrain.png",  // Liktsey & Tarchit Google Earth
       ojas_school:      "assets/ojas-school.png",      // RRGS Thar desert school aerial
       ojas_board:       "assets/ojas-board.png",       // Project OJAS 25th Dec, 25 corkboard
       ojas_terrain:     "assets/ojas-terrain.png",     // User-supplied Thar site view
-      pench_cover:      "assets/pench/pench-01.png",   // T.I.G.E.R. Page 1 forest cover
       pench_heatmap:    "assets/pench/pench-05.png",   // T.I.G.E.R. Page 5 surveyed RF coverage
       pench_los:        "assets/pench-los-model.png",  // T.I.G.E.R. Page 5 bottom 3D LoS radial model
       gor:              "assets/gorewada-plan.png"     // Gorewada master plan
@@ -659,7 +655,7 @@
     var PROJECTS = [
       {
         id: "tiger", t: "T.I.G.E.R. at Pench", w: "Pench (Indira Priyadarshini) Tiger Reserve, Maharashtra",
-        st: "Proposal · Feasibility + Phase 1", img: "pench_cover", chips: ["Wildlife monitoring", "Wireless backhaul", "Solar field nodes"],
+        st: "Proposal · Feasibility + Phase 1", img: "pench_heatmap", chips: ["Wildlife monitoring", "Wireless backhaul", "Solar field nodes"],
         gallery: [
           ["assets/pench/pench-02.png", "Landscape context for a proposed low-intrusion monitoring and response system.", "Pench landscape and community context"],
           ["assets/pench/pench-03.png", "Connected system: field detection, wireless backhaul, control room, and ranger action.", "Pench connected system architecture"],
@@ -674,7 +670,6 @@
         h: [["Field-first", "Survey and validation"], ["Three layers", "Capture to control"], ["Off-grid", "Solar-powered sites"], ["Rapid alert", "Response workflow"]],
         b: function() {
           return '<div class="project-blog"><article class="story-main">'
-            + asIsFrame("pench_cover", "T.I.G.E.R. · Tracking Intelligence for Guidance and Engagement Response", "Pench T.I.G.E.R. project overview")
             + '<p class="story-lead">Designing earlier warning for a living landscape, with technology that supports field teams without overpowering the habitat it is meant to protect.</p>'
             + '<p>Pench brings together wildlife movement, fire risk, community edges, and difficult terrain. The T.I.G.E.R. proposal approaches that complexity as one connected system: detect a signal in the field, move it across a resilient wireless layer, and give an authorised team the context needed to decide what happens next.</p>'
             + '<h2>The brief: shorten the distance between an event and a response</h2>'
@@ -694,15 +689,11 @@
       },
       {
         id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh",
-        st: "Field analysis · Directional RF", img: "ladakh_dish_1",
+        st: "Field analysis · Directional RF", img: "secmol_map",
         chips: ["High-altitude terrain", "Directional RF", "Community fit"],
         h: [["Site-first", "Terrain analysis"], ["Directional", "Focused backhaul"], ["Multi-phase", "Field deployment"], ["Handover", "Documented system"]],
         b: function() {
           return '<div class="project-blog"><article class="story-main">'
-            + '<div class="grid-3" style="align-items:start;">'
-            +   asIsFrame("ladakh_dish_1", "Directional repeater antennas on a mountain route", "Dual directional dish antennas on a Ladakh mountain repeater")
-            +   asIsFrame("ladakh_dish_2", "A link designed to keep working through snowfall", "Directional antenna operating in Ladakh snowfall")
-            + '</div>'
             + '<p class="story-lead">In Ladakh, the last mile begins with the first line of sight.</p>'
             + '<p>SECMOL and the surrounding village sites sit in a landscape where distance, altitude, weather, and sparse settlement patterns all shape the network. The story is not simply about bringing internet to a remote place. It is about choosing a communication method that can be surveyed, aligned, powered, maintained, and expanded by a field team working in a demanding environment.</p>'
             + '<h2>The problem: connect communities across difficult terrain</h2>'
@@ -913,8 +904,6 @@
           + '<section class="sec"><div class="w">'
           + '<div class="sec-head"><span class="sec-eye mono">SECMOL &amp; Ladakh · Field Deployments</span><h2>Snow-rated dishes, Ice Stupa &amp; 3D ridge surveys.</h2></div>'
           + '<div class="grid-3" style="align-items:start;">'
-          +   asIsFrame("ladakh_dish_1", "Dual directional mountain-top repeaters", "Dual directional dish antennas on snow ridge")
-          +   asIsFrame("ladakh_dish_2", "Fatehrakh IS site in heavy snowfall", "Single directional dish in snowfall")
           +   asIsFrame("ladakh_stupa", "Ice Stupa site in Ladakh", "Ladakh Ice Stupa snow formation")
           + '</div>'
           + '<div class="story-note" style="margin-top:18px;"><span class="mono">LADAKH FIELD NOTE</span><strong>Every route begins with a site analysis.</strong><p>Terrain, line of sight, power, weather, security, and local maintenance determine the final link design. The public case study keeps exact site coordinates and internal planning details private.</p></div>'
