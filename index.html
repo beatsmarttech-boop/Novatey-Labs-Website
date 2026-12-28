@@ -475,10 +475,6 @@
     .hero-link-primary:hover { background: #6feaf5; }
     .hero-link-ghost { border: 1px solid rgba(255,255,255,.24); color: #d8eae7; }
     .hero-link-ghost:hover { border-color: #6feaf5; color: #6feaf5; }
-    .hero-v2-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 52px; max-width: 520px; }
-    .hero-v2-stat { border-top: 1px solid rgba(255,255,255,.2); padding-top: 12px; }
-    .hero-v2-stat b { display: block; color: #f3f7f5; font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(1.25rem, 2.4vw, 2rem); letter-spacing: -.04em; }
-    .hero-v2-stat span { color: #8da9b0; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; }
     .hero-v2-visual { position: relative; min-height: 510px; padding: 13px; border: 1px solid rgba(176,231,220,.32); border-radius: 24px; background: rgba(7,30,44,.68); box-shadow: 0 28px 90px rgba(0,0,0,.22); transform: translate3d(calc(var(--mx, 0) * 14px), calc(var(--my, 0) * 10px), 0); transition: transform .28s var(--ease-out-expo); }
     .visual-head, .visual-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #8fb0b4; font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; }
     .visual-head { padding: 4px 7px 12px; }
@@ -514,7 +510,7 @@
     .home-end h2 { max-width: 11ch; color: #fff; font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2.4rem, 6vw, 5.6rem); line-height: .9; letter-spacing: -.055em; }
     .home-end p { max-width: 40ch; color: #b5cdd1; margin-top: 16px; }
     @media (max-width: 1020px) { .hero-v2-inner { grid-template-columns: 1fr; } .hero-v2-copy { max-width: 720px; } .hero-v2-visual { min-height: 430px; } .home-end-inner { align-items: start; flex-direction: column; } }
-    @media (max-width: 720px) { .hero-v2 { min-height: 0; } .hero-v2-inner { padding-top: 68px; padding-bottom: 64px; } .hero-v2 h1 { font-size: clamp(3rem, 15vw, 5.2rem); } .hero-v2-stats { gap: 10px; margin-top: 36px; } .hero-v2-stat span { font-size: .6rem; } .hero-v2-visual { min-height: 380px; padding: 9px; border-radius: 17px; } .terrain-wrap, .terrain-wrap img { min-height: 320px; } .terrain-pin { padding: 6px 7px; } .terrain-pin small { font-size: .5rem; } .pin-forest { left: 4%; top: 14%; } .pin-cold { left: 32%; top: 48%; } .pin-hot { right: 4%; bottom: 10%; } .hero-marquee-track { gap: 18px; } }
+    @media (max-width: 720px) { .hero-v2 { min-height: 0; } .hero-v2-inner { padding-top: 68px; padding-bottom: 64px; } .hero-v2 h1 { font-size: clamp(3rem, 15vw, 5.2rem); } .hero-v2-visual { min-height: 380px; padding: 9px; border-radius: 17px; } .terrain-wrap, .terrain-wrap img { min-height: 320px; } .terrain-pin { padding: 6px 7px; } .terrain-pin small { font-size: .5rem; } .pin-forest { left: 4%; top: 14%; } .pin-cold { left: 32%; top: 48%; } .pin-hot { right: 4%; bottom: 10%; } .hero-marquee-track { gap: 18px; } }
     .join-card { background: var(--navy-950); color: #f1f6f2; border-radius: 14px; padding: clamp(24px, 4vw, 38px); }
     .join-card > span { color: var(--cyan); font-size: .68rem; letter-spacing: .06em; }
     .join-card h2 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; font-size: clamp(2rem, 4vw, 3rem); line-height: 1; margin: 12px 0 24px; letter-spacing: -.03em; }
@@ -837,7 +833,6 @@
           + '<h1>When the map ends,<br><em>the system begins.</em></h1>'
           + '<p>Novatey Labs designs and deploys connected systems for the places ordinary infrastructure cannot reach.</p>'
           + '<div class="hero-v2-actions"><a class="hero-link hero-link-primary" href="projects.html">Explore field work <span>↗</span></a><a class="hero-link hero-link-ghost" href="contact.html">Start a brief</a></div>'
-          + '<div class="hero-v2-stats"><div class="hero-v2-stat"><b>5–10 min</b><span>response target</span></div><div class="hero-v2-stat"><b>4,594 m</b><span>highest relay</span></div><div class="hero-v2-stat"><b>6.9 km</b><span>cluster link</span></div></div>'
           + '</div>'
           + '<div class="hero-v2-visual" data-node="field"><div class="visual-head"><span class="mono">FIELD SYSTEM 01</span><span class="visual-status"><i></i> ENGINEERED / 2026</span></div>'
           + '<div class="terrain-wrap"><img src="assets/extreme-terrains.png" alt="Connectivity systems across forest, cold desert, and hot desert environments" loading="eager" decoding="async"><div class="terrain-tint"></div><span class="terrain-pin pin-forest"><i></i><b>PENCH</b><small>FOREST / 741 SQ. KM</small></span><span class="terrain-pin pin-cold"><i></i><b>LADAKH</b><small>HIGH ALTITUDE / 4,594 M</small></span><span class="terrain-pin pin-hot"><i></i><b>THAR</b><small>OFF-GRID / 24×7</small></span><div class="signal-orbit orbit-a"></div><div class="signal-orbit orbit-b"></div></div>'
