@@ -616,7 +616,7 @@
 
     function ic(id) { return '<svg width="22" height="22" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
 
-    function smartErr(el, fallbackHtml) {
+    function smartErr(el) {
       if (!el.dataset.step) {
         el.dataset.step = "jpg";
         el.src = el.src.replace(/\.(png|jpeg)$/i, ".jpg");
@@ -628,16 +628,16 @@
         return;
       }
       var wrap = document.createElement("div");
-      wrap.innerHTML = fallbackHtml;
-      el.parentNode.replaceChild(wrap.firstChild, el);
+      wrap.className = el.className || "image-fallback";
+      wrap.setAttribute("aria-hidden", "true");
+      el.parentNode.replaceChild(wrap, el);
     }
     window.smartErr = smartErr;
 
-    function asIsFrame(key, caption, alt, fallbackSvg) {
+    function asIsFrame(key, caption, alt) {
       var src = IM[key];
-      var fb = fallbackSvg || '<div style="padding:36px 20px;border-radius:12px;background:linear-gradient(135deg,#091d3a,#087a84);color:#fff;text-align:center;font-weight:600;">' + alt + '<div style="font-size:0.78rem;opacity:0.8;margin-top:6px;">Place image at ' + src + '</div></div>';
       return '<div class="asis-frame">'
-        + '<img src="' + src + '" alt="' + alt + '" loading="lazy" decoding="async" onerror="smartErr(this, \'' + fb.replace(/'/g, "\\'") + '\')">'
+        + '<img src="' + src + '" alt="' + alt + '" loading="lazy" decoding="async" onerror="smartErr(this)">'
         + '</div>';
     }
 
@@ -763,7 +763,7 @@
 
     function renderProjCard(p) {
       var media = IM[p.img]
-        ? '<img class="p-bg" src="' + IM[p.img] + '" alt="' + p.t + '" loading="lazy" decoding="async" onerror="smartErr(this, \'<div class=p-bg style=background:linear-gradient(135deg,#08203e,#087a84)></div>\')">'
+        ? '<img class="p-bg" src="' + IM[p.img] + '" alt="' + p.t + '" loading="lazy" decoding="async" onerror="smartErr(this)">'
         : '<div class="p-bg" style="background:linear-gradient(135deg,#08203e 0%,#087a84 100%)"></div>';
       return '<a class="p-card" href="#project-' + p.id + '">'
         + media
