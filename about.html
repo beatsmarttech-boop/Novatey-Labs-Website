@@ -589,8 +589,8 @@
       extreme_terrains: "assets/extreme-terrains.png", // 3-terrain infographic banner
       core_service_portfolio: "assets/core-service-portfolio.png", // Core service portfolio visual
       ladakh_stupa:     "assets/ladakh-ice-stupa.png", // Ladakh Ice Stupa
-      secmol_map:       "assets/secmol-terrain.png",   // SECMOL & Rumchung Google Earth
-      tarchit_map:      "assets/tarchit-terrain.png",  // Liktsey & Tarchit Google Earth
+      secmol_map:       "assets/secmol-terrain.png",   // SECMOL terrain map
+      ladakh_relay_map: "assets/ladakh-relay-terrain.png", // Ladakh relay terrain map
       ojas_school:      "assets/ojas-school.png",      // RRGS Thar desert school aerial
       ojas_board:       "assets/ojas-board.png",       // Project OJAS 25th Dec, 25 corkboard
       pench_heatmap:    "assets/pench/pench-05.png",   // T.I.G.E.R. Page 5 surveyed RF coverage
@@ -672,22 +672,22 @@
         }
       },
       {
-        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus, Rumchung & Tarchit · Ladakh (3,207–4,594 m)",
+        id: "secmol", t: "SECMOL & Ladakh Villages", w: "SECMOL Campus · Ladakh high-altitude network (3,207–4,594 m)",
         st: "Field Work & Survey", img: "secmol_map",
-        chips: ["3,207–4,594 m", "Ice Stupa · Mountain Top", "Rumchung & Tarchit"],
-        h: [["3,609 m", "SECMOL Mountain Top"], ["4,594 m", "Tarchit Top Relay"], ["3,448 m", "Rumchung Village"], ["3,939 m", "Tarchit Village"]],
+        chips: ["3,207–4,594 m", "Ice Stupa · Mountain Top", "High-altitude field network"],
+        h: [["3,609 m", "SECMOL Mountain Top"], ["4,594 m", "Mountain Top Relay"], ["3,448 m", "Remote Village Site"], ["3,939 m", "Remote Village Relay"]],
         b: function() {
           return '<div class="grid-3" style="align-items:start;">'
             +   asIsFrame("ladakh_stupa", "High-altitude Ice Stupa site, Ladakh", "Ladakh Ice Stupa in snow")
             + '</div>'
-            + asIsFrame("secmol_map", "Jio Tower (3,314 m) -> SECMOL Campus (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL Campus, Mountain Top, and Rumchung Village")
-            + asIsFrame("tarchit_map", "Liktsey Jio Tower (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey Jio Tower, Tarchit Top, and Tarchit Village")
+            + asIsFrame("secmol_map", "SECMOL campus and mountain relay terrain survey", "SECMOL and Ladakh terrain survey")
+            + asIsFrame("ladakh_relay_map", "Ladakh relay route terrain survey", "Ladakh relay route terrain survey")
             + '<div class="rules-5" style="margin-top:20px;">'
             + '<div class="rule-tile"><span class="mono num">SECMOL</span><strong>Campus Site</strong><span>34°07\'52"N 77°26\'36"E · 3,207 m</span></div>'
             + '<div class="rule-tile"><span class="mono num">PEAK 01</span><strong>SECMOL Mountain Top</strong><span>34°07\'49"N 77°25\'37"E · 3,609 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">VILLAGE 01</span><strong>Rumchung Cell Site</strong><span>34°06\'42"N 77°23\'40"E · 3,448 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">PEAK 02</span><strong>Tarchit Top Relay</strong><span>33°42\'51"N 77°56\'14"E · 4,594 m</span></div>'
-            + '<div class="rule-tile"><span class="mono num">VILLAGE 02</span><strong>Tarchit Cell Site</strong><span>33°42\'03"N 77°56\'13"E · 3,939 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">VILLAGE 01</span><strong>Remote Village Cell Site</strong><span>34°06\'42"N 77°23\'40"E · 3,448 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">PEAK 02</span><strong>Mountain Top Relay</strong><span>33°42\'51"N 77°56\'14"E · 4,594 m</span></div>'
+            + '<div class="rule-tile"><span class="mono num">VILLAGE 02</span><strong>Remote Village Relay</strong><span>33°42\'03"N 77°56\'13"E · 3,939 m</span></div>'
             + '</div>';
         }
       },
@@ -878,8 +878,8 @@
           +   asIsFrame("ladakh_stupa", "Ice Stupa site in Ladakh", "Ladakh Ice Stupa snow formation")
           + '</div>'
           + '<div class="grid-2" style="align-items:start;">'
-          +   asIsFrame("secmol_map", "Jio (3,314 m) -> SECMOL (3,207 m) & Top (3,609 m) -> Rumchung (3,448 m)", "Google Earth terrain survey for SECMOL & Rumchung")
-          +   asIsFrame("tarchit_map", "Liktsey Jio (3,588 m) -> Tarchit Top (4,594 m) -> Tarchit Village (3,939 m)", "Google Earth terrain survey for Liktsey & Tarchit")
+          +   asIsFrame("secmol_map", "SECMOL campus and mountain relay terrain survey", "Google Earth terrain survey for SECMOL and Ladakh")
+          +   asIsFrame("ladakh_relay_map", "Ladakh relay route terrain survey", "Google Earth terrain survey for Ladakh relay route")
           + '</div>'
           + '<div style="margin-top:6px;"><a href="#project-secmol" class="btn btn-primary">View Full SECMOL Project →</a></div>'
           + '</div></section>'
